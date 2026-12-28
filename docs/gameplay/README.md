@@ -44,3 +44,19 @@ These tests used the V3 Guest button in Unity Play Mode with prepared progress a
 ![Waterfall on the coast](../media/flow.jpg)
 
 The eastern current feeds the tree after Veyr. Releasing the water into the sea comes later, after Octavian and purification.
+
+## Coast Playtest 01
+
+![Seeker and Mango at Resting Beach with the First Steps banner](../media/resting-beach.jpg)
+
+We tested the coastal changes through Opening V3 and the Guest button in the Unity Editor. We used disposable saves, prepared inventory and scripted positioning to isolate these cases.
+
+| Player action | What happened |
+| --- | --- |
+| Approach a buried hunter, then enter Starfish Cove | The hunter spent its attempt. The previous patrol shut down as the cove archer and sandfish became active. |
+| Try the shell puzzle before paying, then offer a core twice | The early turn failed. Only one core was spent. The route stayed locked until both shrines were solved. |
+| Break a remedy jar at one of three hearts | A heart landed on the ground. Health stayed at one until Seeker picked it up, then rose to three. |
+| Fight Veyr | Two grenade captures and three sword hits across the fight produced one flask break. The saved victory left eight grenades. |
+| Collect the reward after Octavian | The save showed one Moonbag after Mango spoke. Purification waited for confirmation at the altar. |
+
+For the last case we set Octavian to one health before the finishing strike. A full battle and an uninterrupted run from a fresh save are still open checks. This playtest covers the development project. It does not certify an Android release or a wallet session.

@@ -1,5 +1,13 @@
 # SOLDA changelog
 
+## Coast Playtest 01 · December 2026
+
+- Added coastal patrols and ground pickups from breakable supplies.
+- Separated shrine payments from puzzle completion and the Moonbag pickup from purification.
+- Veyr now requires two distinct exposed windows to cut the flask.
+
+[Guest test results and limits](docs/gameplay/README.md#coast-playtest-01)
+
 ## Development build · unreleased
 
 - Opening V3 integrates the title, Guest path and wake sequence in the gameplay scene.
