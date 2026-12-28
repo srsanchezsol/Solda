@@ -11,7 +11,7 @@ The same beach has served three different purposes. These previews show the back
 
 ![Seeker and Mango on the beach after the rescue](../media/mango.jpg)
 
-Seeker wakes in Wrecklight Grotto and reaches the sand alone. Rescuing Mango brings a companion into the journey. The first Tide Core can be traded for the red backpack. Brom supplies grenades for opening the path to Crown Pool.
+Seeker wakes in Wrecklight Grotto and reaches the sand alone. Rescuing Mango brings a companion into the journey. The first Tide Core is traded for the red backpack. Brom supplies grenades for opening the path to Crown Pool.
 
 ## Reading a boss attack
 
@@ -59,4 +59,17 @@ We tested the coastal changes through Opening V3 and the Guest button in the Uni
 | Fight Veyr | Two grenade captures and three sword hits across the fight produced one flask break. The saved victory left eight grenades. |
 | Collect the reward after Octavian | The save showed one Moonbag after Mango spoke. Purification waited for confirmation at the altar. |
 
-For the last case we set Octavian to one health before the finishing strike. A full battle and an uninterrupted run from a fresh save are still open checks. This playtest covers the development project. It does not certify an Android release or a wallet session.
+For the last case we set Octavian to one health before the finishing strike. The next playtest covers the full battle. This playtest covers the development project. It does not certify an Android release or a wallet session.
+
+## Fresh Guest run
+
+On December 28, 2026 we started with an empty Guest save in the production scene in Unity 6000.3.9f1. The test drove the virtual stick, combat controls and dialogue actions. We paused the editor between input sequences and skipped cinematics on retries. Seeker walked the route with the gear earned during play. The save survived multiple deaths and editor restarts.
+
+| Checkpoint | Observed result |
+| --- | --- |
+| Wrecklight to Crown Pool | Seeker started with three hearts and no weapon. The first core paid for the backpack. Brom supplied ten grenades. The first valid hit on the rocks survived a death. The third opened the pool. |
+| Two shrines and Veyr | Each shrine consumed a core. Both puzzles stayed solved after death. Veyr captured two grenades, and the empty pouch refilled to ten in the arena. |
+| Normal Octavian | The winning attempt began at full boss health. Four grenades opened four attack windows. Seeker swung the sword four times in each window. Seeker had one grenade left. |
+| Recovery and rewards | Reopening Guest before purification preserved the victory and one Moonbag. The chest increased maximum health from three to four. Declining the altar left the spring unchanged. Confirming it restored the spring. The next death led to the city. |
+
+We still need an uninterrupted device playthrough and a separate check of the optional marked arm reward. These observations apply to the private development project. The public source snapshot and the earlier Android package have their own test records.

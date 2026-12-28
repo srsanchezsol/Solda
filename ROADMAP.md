@@ -3,7 +3,7 @@
 | Milestone | Evidence | Next check |
 | --- | --- | --- |
 | Android opening | [V3 captures](README.md) | Repeat a cold start on a physical Seeker |
-| Coastal progression | [Guest playtests](docs/gameplay/README.md) | Complete the route from a fresh save without prepared inventory |
+| Coastal progression | [Guest playtests](docs/gameplay/README.md) | Repeat the full Guest route on device without editor pauses and check the optional sword |
 | Solana Mobile | [Devnet adapter](docs/architecture/README.md) | Verify approval, rejection, timeout and reconnect on device |
 | Build history | [Android manifest catalog](docs/development-history/README.md) | Pair the next signed package with its exact source revision |
 

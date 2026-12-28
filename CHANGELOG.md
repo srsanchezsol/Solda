@@ -1,5 +1,10 @@
 # SOLDA changelog
 
+## Fresh Guest playthrough · December 28, 2026
+
+- Completed the [coastal route through normal Octavian](docs/gameplay/README.md#fresh-guest-run) in Unity 6000.3.9f1 using one new Guest save across deaths and restarts.
+- Verified the reward before purification, reopened the game and confirmed the altar separately. This test covers the development project. The Android build still needs a full run.
+
 ## Android QA 1.0.49 · December 28, 2026
 
 - Verified the ARM64 [package fingerprint](docs/development-history/android.csv), Android manifest and APK signature for version code 8.

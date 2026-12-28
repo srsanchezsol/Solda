@@ -31,6 +31,8 @@ Seeker wakes in a shipwreck grotto. On the beach, a stranded companion needs hel
 
 The starfish warn before they attack. Later, Veyr forces a choice between staying close to hit the flask and moving to shelter. In one Guest test we deliberately rejected the victory save. The door stayed shut. Retrying opened it with eight grenades left, exactly what the player had before the failed write.
 
+A fresh Guest save has now reached and defeated normal Octavian in the development editor. [See the route and save checks](docs/gameplay/README.md#fresh-guest-run).
+
 [Inspect the playtest records](docs/gameplay/evidence.txt) · [Compare the encounters](docs/gameplay/README.md#reading-a-boss-attack)
 
 ## Solana Mobile
