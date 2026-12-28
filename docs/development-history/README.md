@@ -13,6 +13,7 @@
 | December 25–26 | Android QA manifests | First Light, Heartwater and Coast use a separate QA application ID. Coast advances from version code 5 to 7. |
 | December 27 | Gameplay captures and test logs | Opening V3, the coastal route, three starfish encounters, water flow and Veyr appear in the development build. |
 | December 28 | Android 15 ARM64 emulator | Coast 1.0.49 (code 8) passed signature and package checks. A clean install reached the title, Guest shipwreck, waking dialogue and touch movement in the grotto. |
+| December 28 | Android 15 ARM64 emulator | Coast 1.0.50 (code 9) installed cleanly. The exported and installed APKs had identical SHA-256 hashes. |
 
 Dates use Mexico City time for Git milestones. Archive dates describe when files were collected. A blank date means the original archive date is unknown. The rows above do not assign an APK to a commit by date.
 

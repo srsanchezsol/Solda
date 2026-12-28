@@ -1,5 +1,11 @@
 # SOLDA changelog
 
+## Android QA 1.0.50 · December 28, 2026
+
+- Rebuilt Coast for ARM64 with Unity 6000.3.9f1 and a clean player cache. The UnityFS size check, APK signature, alignment and ZIP integrity checks passed.
+- Verified the [package fingerprint](docs/development-history/android.csv) against the installed APK on a fresh Android 15 emulator. The private build launched and reached the Guest voyage.
+- Physical device installation and end-to-end progression on Android remain open.
+
 ## Fresh Guest playthrough · December 28, 2026
 
 - Completed the [coastal route through normal Octavian](docs/gameplay/README.md#fresh-guest-run) in Unity 6000.3.9f1 using one new Guest save across deaths and restarts.

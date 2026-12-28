@@ -45,4 +45,4 @@ Players can start as a guest or connect an Android wallet. The development adapt
 
 **Development footage** · Opening V3 and the expanded coast run in a later working project that starts in `Assets/solda backup.unity`. The images above document that work. Checking out the public baseline will reproduce the earlier project.
 
-**Android builds** · [18 distinct package fingerprints](docs/development-history/android.csv) document the archive. No current APK is distributed here. See the [release checklist](ROADMAP.md) and [changelog](CHANGELOG.md).
+**Android builds** · [19 distinct package fingerprints](docs/development-history/android.csv) document the archive. No current APK is distributed here. See the [release checklist](ROADMAP.md) and [changelog](CHANGELOG.md).
