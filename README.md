@@ -1,0 +1,46 @@
+<div align="center">
+
+![The Legend of SOLDA — Connect Wallet or Play as Guest](docs/media/title.jpg)
+
+# The Legend of SOLDA
+
+**A pixel-art action adventure for Android · Unity 6 · Solana Devnet**
+
+[Playtest journal](docs/gameplay/README.md) · [Build history](docs/development-history/README.md) · [Wallet architecture](docs/architecture/README.md) · [Roadmap](ROADMAP.md)
+
+</div>
+
+Seeker wakes in a shipwreck grotto. On the beach, a stranded companion needs help. Rescue Mango, trade your first Tide Core for a backpack and learn to use the tide itself against the guardians of the coast.
+
+| Wrecklight Grotto | Offshore Court |
+| --- | --- |
+| ![Seeker’s first steps in the grotto](docs/media/grotto.jpg) | ![Veyr locks onto a dive target](docs/media/veyr.jpg) |
+| Opening V3 on Android | Veyr in Unity Play Mode |
+
+## One beach, three generations
+
+| Original | Neri | Wrecklight |
+| --- | --- | --- |
+| ![First shore](docs/media/original.jpg) | ![Neri shore](docs/media/neri.jpg) | ![Current shore](docs/media/wrecklight.jpg) |
+
+[Follow the rescue and see how the coast changed →](docs/gameplay/README.md)
+
+## A fight you can read
+
+![Pearl Beach gameplay captured during development](docs/media/pearl.gif)
+
+The starfish warn before they attack. Later, Veyr forces a choice between staying close to hit the flask and moving to shelter. In one Guest test we deliberately rejected the victory save. The door stayed shut. Retrying opened it with eight grenades left, exactly what the player had before the failed write.
+
+[Inspect the playtest records](docs/gameplay/evidence.txt) · [Compare the encounters](docs/gameplay/README.md#reading-a-boss-attack)
+
+## Solana Mobile
+
+Players can start as a guest or connect an Android wallet. The development adapter uses Mobile Wallet Adapter on Devnet and discards stale login replies. [Read the C# adapter and device test plan](docs/architecture/README.md).
+
+## Which version is here?
+
+**Public Unity source** · The [Colosseum milestone](https://github.com/srsanchezsol/Solda/tree/3b47b1ea130a6d1222d052743dd6356b556c3326) is the gameplay baseline in this checkout. Open the repository root with Unity 6000.3.9f1, let packages resolve, then start from `Assets/Intro.unity`.
+
+**Development footage** · Opening V3 and the expanded coast run in a later working project that starts in `Assets/solda backup.unity`. The images above document that work. Checking out the public baseline will reproduce the earlier project.
+
+**Android builds** · [17 distinct package fingerprints](docs/development-history/android.csv) document the archive. No current APK is distributed here. See the [release checklist](ROADMAP.md) and [changelog](CHANGELOG.md).

@@ -1,0 +1,24 @@
+# SOLDA changelog
+
+## Development build · unreleased
+
+- Opening V3 integrates the title, Guest path and wake sequence in the gameplay scene.
+- Wrecklight Beach connects the Mango rescue to the backpack exchange and coastal exploration.
+- Pearl Nursery, Breaker Den and Crown Pool use distinct attack patterns.
+- The Feather Bluff offerings gate Veyr. Victory feeds the eastern current. Glasswater returns the player to Tidegate.
+- A failed victory write can be retried. A defeat returns Seeker to the bluff with one heart.
+- The Android Devnet adapter handles timeouts and late wallet replies.
+
+[Gameplay and test coverage](docs/gameplay/README.md)
+
+## Public repository · December 2026
+
+Added the retrospective archive, Android fingerprint checker, gameplay comparison and wallet implementation notes. The public gameplay baseline remains the May project.
+
+## May 12, 2026
+
+[Colosseum Final Build](https://github.com/srsanchezsol/Solda/commit/3b47b1ea130a6d1222d052743dd6356b556c3326)
+
+## March 9, 2026
+
+[Initial Unity project](https://github.com/srsanchezsol/Solda/commit/ebd7bb21957d0a87e562c5c4e0978c9378f320bb)
