@@ -1,0 +1,32 @@
+STAR pearl end Fin/0 t=0.00 pos=(0.00, 0.51, 0.00) hp=0 hero=3/True beat=False marks=0 fry=0 core=3 stars=1 ready=True
+STAR breaker end Fin/1 t=0.00 pos=(2.00, 0.65, 0.00) hp=0 hero=3/True beat=False marks=0 fry=0 core=4 stars=3 ready=True
+STAR crown end Fin/2 t=0.00 pos=(0.00, -0.20, 0.00) hp=0 hero=2/False beat=False marks=0 fry=0 core=3 stars=4 ready=True
+STAR crown endCount=1 delta=1 disk=4 residents=
+
+Veyr / normal
+VEY unpaid=False skull=False
+VEY paid=True skull=True
+VEY pause=True frozen=True
+VEY wind=1.1 pos=(1.00, -2.10)
+VEY disk=True shots=2 captures=2 shatter=1 swords=2 threshold=False
+VEY return room=cove bound=True phase=Open t=0.00 pos=(-111.92, 33.61) hp=3/True ammo=8 paused=False clear=True gate=True glass=True tree=False ready=True
+VEY inspect room=cove bound=True phase=Open t=0.00 pos=(-111.92, 34.33) hp=3/True ammo=8 paused=False clear=True gate=True glass=True tree=True ready=True
+
+Veyr / reintento/
+VEY unpaid=False skull=False
+VEY paid=True skull=True
+VEY pause=True frozen=True
+VEY wind=0 pos=(-4.00, -3.10)
+VEY rejected=True disk=False closed=True mute=True reduced=True
+VEY retried room=court bound=True phase=Breaking t=0.01 pos=(0.00, -1.64) hp=3/True ammo=8 paused=False clear=True gate=False glass=False tree=False ready=True
+VEY disk=True shots=2 captures=2 shatter=0 swords=2 threshold=False
+VEY return room=cove bound=True phase=Open t=0.00 pos=(-111.92, 33.61) hp=3/True ammo=8 paused=False clear=True gate=True glass=True tree=False ready=True
+VEY inspect room=cove bound=True phase=Open t=0.00 pos=(-111.92, 34.33) hp=3/True ammo=8 paused=False clear=True gate=True glass=True tree=True ready=True
+
+Veyr / derrota/
+VEY unpaid=False skull=False
+VEY paid=True skull=True
+VEY death=True pending=True hp=0
+VEY revived room=cove bound=True phase=Sealed t=0.00 pos=(-95.20, 33.74) hp=1/False ammo=0 paused=False clear=False gate=False glass=False tree=False ready=True
+VEY bluff=True pending=False skull=True
+VEY afterdeath room=court bound=True phase=Awakening t=0.50 pos=(0.00, -2.74) hp=1/False ammo=0 paused=False clear=False gate=False glass=False tree=False ready=True

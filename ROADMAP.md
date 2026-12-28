@@ -1,0 +1,17 @@
+# Road to the hackathon build
+
+| Milestone | Evidence | Next check |
+| --- | --- | --- |
+| Android opening | [V3 captures](README.md) | Repeat a cold start on a physical Seeker |
+| Coastal progression | [Guest playtests](docs/gameplay/README.md) | Complete the route from a fresh save without prepared inventory |
+| Solana Mobile | [Devnet adapter](docs/architecture/README.md) | Verify approval, rejection, timeout and reconnect on device |
+| Build history | [Android manifest catalog](docs/development-history/README.md) | Pair the next signed package with its exact source revision |
+
+## Before distributing a build
+
+- [ ] Review redistribution rights and exclude signing material, debug symbols and private data.
+- [ ] Restore the release source in a clean workspace and validate Unity package and scene references.
+- [ ] Run the device checks above and verify save migration and recovery.
+- [ ] Build from a clean commit. Record the version code, SHA-256, device results and known issues.
+- [ ] Tag the tested revision and attach only the approved APK to its GitHub release.
+- [ ] Record a continuous gameplay trailer from that revision.
