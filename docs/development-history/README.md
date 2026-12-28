@@ -24,3 +24,5 @@ The inventory includes 11 historical packages and six QA packages. A separate cr
 ## How to check a copy
 
 Run `shasum -a 256 path/to/game.apk` and compare all 64 characters with the [catalog](android.csv). For a future release, record the clean source revision, Android version, signing certificate fingerprint, device test result and APK digest together at build time.
+
+From the repository root, run `python3 tools/check_builds.py` to validate the catalog. Supply one or more local APK paths to identify them offline. The tool returns a nonzero exit code if any file is unknown.
