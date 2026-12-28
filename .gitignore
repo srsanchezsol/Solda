@@ -1,0 +1,60 @@
+# Unity caches and local builds at the project root
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emory[Cc]aptures/
+/[Rr]ecordings/
+/.gradle/
+/ExportedObj/
+/[Uu]nityGenerated/
+/.vs/
+/.idea/
+
+# Generated IDE files. Keep shared .vscode settings subject to review.
+/*.csproj
+/*.sln
+/*.slnx
+/*.suo
+/*.user
+/*.pidb
+/*.booproj
+/*.svd
+/*.pdb
+/*.mdb
+*.tmp
+.DS_Store
+._*
+Thumbs.db
+
+# Local distributions and Android tooling
+*.apk
+*.aab
+*.apks
+*.unitypackage
+*.ipa
+/local.properties
+/keystore.properties
+/[Aa]rtifacts/
+
+# Signing material, local environments and private keys
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+*.key
+*.mobileprovision
+.env
+.env.*
+!.env.example
+!.env.sample
+/Secrets/
+/SOLDA_Archivo/
+/SOLDA_Historical_Builds/
+
+# Keep Unity sources, their .meta files, package manifests and project settings.
+# Review already tracked files and outgoing history separately.
