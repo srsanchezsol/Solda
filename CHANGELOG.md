@@ -1,5 +1,11 @@
 # SOLDA changelog
 
+## Android QA 1.0.49 · December 28, 2026
+
+- Verified the ARM64 [package fingerprint](docs/development-history/android.csv), Android manifest and APK signature for version code 8.
+- Installed the private build on a fresh Android 15 emulator. Opening V3 played, Play as Guest started the voyage, and touch input moved Seeker after the waking dialogue.
+- Physical Seeker testing, wallet sign-in and a continuous coastal playthrough remain open. The APK stays in the private test archive.
+
 ## Coast Playtest 01 · December 2026
 
 - Added coastal patrols and ground pickups from breakable supplies.
