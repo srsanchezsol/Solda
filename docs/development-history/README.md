@@ -1,0 +1,26 @@
+# From the first launcher to the coast
+
+[Android fingerprints](android.csv) · [Public source history](https://github.com/srsanchezsol/Solda/commits/main/)
+
+## What the records establish
+
+| Date | Evidence | What changed |
+| --- | --- | --- |
+| March 9, 2026 | [First public source snapshot](https://github.com/srsanchezsol/Solda/commit/ebd7bb21957d0a87e562c5c4e0978c9378f320bb) | Starting point for the public Unity project. |
+| May 12 | [Colosseum Final Build](https://github.com/srsanchezsol/Solda/commit/3b47b1ea130a6d1222d052743dd6356b556c3326) | The public baseline uses Unity 6000.3.9f1. Intro leads into the gameplay scene. |
+| December 14–15 | Local Git records | The Android wallet adapter targets Devnet. The prologue gains a skip option. Sword impacts and blocked attacks get distinct feedback. |
+| December 24 | Local Git checkpoint | The team preserved the project before the plaza redesign. Five beta packages share this archive date. |
+| December 25–26 | Android QA manifests | First Light, Heartwater and Coast use a separate QA application ID. Coast advances from version code 5 to 7. |
+| December 27 | Gameplay captures and test logs | Opening V3, the coastal route, three starfish encounters, water flow and Veyr appear in the development build. |
+
+Dates use Mexico City time for Git milestones. Archive dates describe when files were collected. A blank date means the original archive date is unknown. The rows above do not assign an APK to a commit by date.
+
+## Why keep fingerprints?
+
+The two launchers report the same Android version and code. Their SHA-256 digests differ. The same happens with two recovered betas and with Coast 48.1 and Opening V3. Each row represents one distinct file. Labels describe the archive, while version and code come from each Android manifest.
+
+The inventory includes 11 historical packages and six QA packages. A separate crash diagnostic stays private. No binary in this list has been cleared for distribution through this page.
+
+## How to check a copy
+
+Run `shasum -a 256 path/to/game.apk` and compare all 64 characters with the [catalog](android.csv). For a future release, record the clean source revision, Android version, signing certificate fingerprint, device test result and APK digest together at build time.
