@@ -1,5 +1,11 @@
 # SOLDA changelog
 
+## Sword sweep and diagonal travel · December 28, 2026
+
+- Replaced the stationary sword box in Seeker’s main adventure with a rotating blade. The north cut crosses above the hood, and consecutive attacks can reverse or turn toward the next input.
+- Added eight-way travel with four authored facing poses, a short forward step and a local impact pause.
+- Verified [sword contacts and movement](docs/gameplay/README.md#sword-sweep-and-travel) in the Unity editor. The Android QA build predates this change.
+
 ## Coastal combat animation · December 28, 2026
 
 - Fixed rapid taps that could deal damage while Seeker held the previous swing’s final pose. Buffered attacks now start their own animation clock.
