@@ -1,5 +1,15 @@
 # SOLDA changelog
 
+## Blue Bird Plaza and Fox Post · December 28, 2026
+
+- Connected Blue Bird Plaza to Market Avenue and the civic district on foot. The plaza hosts six rotating town criers.
+- Added a delivery that updates the journal at each handoff. Checked [cancellation, saved progress and a fresh Guest start](docs/gameplay/README.md#blue-bird-plaza-and-fox-post).
+
+## Market Avenue and the coast · December 28, 2026
+
+- Connected the shops to the harbour and plaza. Checked shopping, recovery after defeat and the saved balance in Guest mode.
+- Reworked shore encounters and the flow of the coastal channels. See the [playtest notes](docs/gameplay/README.md#market-avenue).
+
 ## Seeker Harbor · December 28, 2026
 
 - Connected the landing pier, canal bridge and market to the plaza on foot.
