@@ -1,5 +1,10 @@
 # SOLDA changelog
 
+## Astral inventory and city errands · December 29, 2026
+
+- The red backpack now opens Astral directly. Players can still reach the full backpack and Archive.
+- Added two optional errands in the plaza and market. Checked that a wrong answer can be retried and that completed errands stay paid after a reload. [Guest test notes](docs/gameplay/README.md#astral-inventory-and-city-errands)
+
 ## Royal Gardens and Blossom Bridge · December 29, 2026
 
 - Opened two walks from Blue Bird Plaza. Seeker can visit the palace courtyard or meet Mango at the bridge. The camera now frames the speaker on the Blue Bird podium.
