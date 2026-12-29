@@ -27,6 +27,8 @@ Seeker wakes in a shipwreck grotto. On the beach, a stranded companion needs hel
 
 [Visit the gallery and cross the red bridge in Panda Garden →](docs/gameplay/README.md#seeker-eden)
 
+[Explore Magic Paradise and revisit the story in the Archive →](docs/gameplay/README.md#after-six)
+
 ## A fight you can read
 
 ![Pearl Beach gameplay captured during development](docs/media/pearl.gif)

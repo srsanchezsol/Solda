@@ -1,5 +1,10 @@
 # SOLDA changelog
 
+## After Six · December 29, 2026
+
+- Opened Magic Paradise and added an optional story to the gallery district. Players can revisit two illustrated scenes in the inventory Archive.
+- Restored access for earlier Normal victories and kept the opening gift unique across save versions. The [Guest checks](docs/gameplay/README.md#after-six) cover interruptions, return visits and a fresh start.
+
 ## Normal progression · December 28, 2026
 
 - Fixed a protest animation that tried to read a missing frame. Made a quest pickup visible against the plaza scenery and corrected directions in the journal.
