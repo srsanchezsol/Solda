@@ -1,5 +1,10 @@
 # SOLDA changelog
 
+## Seeker Eden · December 28, 2026
+
+- Opened a walking route west from Blue Bird Plaza to the art gallery and Panda Garden.
+- Connected three gallery switches to the portrait puzzle and added a wearable opening gift. The [Guest playtest](docs/gameplay/README.md#seeker-eden) covers the letter delivery, the bridge crossing and the garden lesson.
+
 ## Blue Bird Plaza and Fox Post · December 28, 2026
 
 - Connected Blue Bird Plaza to Market Avenue and the civic district on foot. The plaza hosts six rotating town criers.
