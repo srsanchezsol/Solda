@@ -31,6 +31,8 @@ Seeker wakes in a shipwreck grotto. On the beach, a stranded companion needs hel
 
 [Walk to the palace and find Mango on Blossom Bridge →](docs/gameplay/README.md#royal-gardens-and-blossom-bridge)
 
+[Open Astral and meet the neighbors in Blue Bird Plaza →](docs/gameplay/README.md#astral-inventory-and-city-errands)
+
 ## A fight you can read
 
 ![Pearl Beach gameplay captured during development](docs/media/pearl.gif)

@@ -230,3 +230,11 @@ We saved and reopened the production scene in Unity 6000.3.9f1 with Android sele
 | Coast | We crossed between Starfish Cove and Lowwater Landing in both directions at three positions along the path. Movement stayed continuous on all six crossings. |
 
 A second city rebuild preserved the same 1,488 transforms and 204 box colliders. The art revision replaced the former blank layers by retiring 44 redundant details and restoring seven animated lights. The housing system is still pending. Device testing and a new Android build remain separate checks.
+
+## Astral inventory and city errands
+
+Tap the red backpack to see Seeker’s equipment in Astral. **Backpack** opens the full menu, including the Archive. **Close** returns to play from the main Astral screen.
+
+In Blue Bird Plaza, Nell has a problem with a whistle. A second errand sends Seeker to the market fountain. Both are optional. Players can leave a conversation or try another answer.
+
+We tested these changes in the production scene through Opening V3 and Guest in Unity 6000.3.9f1 on macOS. An ammunition grant brought the arrow count from three to four while the inventory was open. The new count and equipped companion survived a restart. With a separate Guest save, both errands paid once and remained complete after a reload. These checks used isolated saves and scripted interaction in the Editor. Physical Android testing remains open.
