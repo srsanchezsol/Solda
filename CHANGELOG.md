@@ -1,5 +1,11 @@
 # SOLDA changelog
 
+## Royal Gardens and Blossom Bridge · December 29, 2026
+
+- Opened two walks from Blue Bird Plaza. Seeker can visit the palace courtyard or meet Mango at the bridge. The camera now frames the speaker on the Blue Bird podium.
+- Added optional tips from Mango and a replayable memory in the Archive. Kept Seeker Eden’s restored facade tied to gallery progress.
+- Smoothed the coastal walk between Starfish Cove and Lowwater Landing. [Read the Guest playtest](docs/gameplay/README.md#royal-gardens-and-blossom-bridge).
+
 ## Harbor and city artwork · December 29, 2026
 
 - Updated the harbor, workshop fronts, market fountain and Blue Bird Plaza along the [walk from Captain Oren to Fox Post](docs/gameplay/README.md#harbor-and-city-artwork).

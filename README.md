@@ -29,6 +29,8 @@ Seeker wakes in a shipwreck grotto. On the beach, a stranded companion needs hel
 
 [Explore Magic Paradise and revisit the story in the Archive →](docs/gameplay/README.md#after-six)
 
+[Walk to the palace and find Mango on Blossom Bridge →](docs/gameplay/README.md#royal-gardens-and-blossom-bridge)
+
 ## A fight you can read
 
 ![Pearl Beach gameplay captured during development](docs/media/pearl.gif)

@@ -213,3 +213,20 @@ In Unity 6000.3.9f1 with Android selected, we saved and reopened the production 
 | Editing | Reapplying the artwork preserved the placement of a moved orange tree and its collider. We then restored its original location. |
 
 The art pass changed 59 visuals, combined 51 older details into larger illustrations and added 56 supporting layers. The connected district retained its 143 box colliders. The generated images occupy about 115 MiB as raw RGBA. Device memory use and frame rate still need an Android hardware check.
+
+## Royal Gardens and Blossom Bridge
+
+From the Blue Bird podium, walk north between the balconies to reach the Royal Gardens. Follow the road east for Blossom Bridge. Mango offers tips along the way. You can turn them off in the Archive and still meet him at the lookout.
+
+We saved and reopened the production scene in Unity 6000.3.9f1 with Android selected. We used the opening menu to enter Guest at 2160 × 1080. These checks used separate copies of saves at different stages of the adventure.
+
+| Route | What we saw in Play Mode |
+| --- | --- |
+| Blue Bird Plaza | Seeker and all six rotating speakers fit in the camera frame. The view followed Seeker again on departure. |
+| Palace approach | We walked to the fountain, spoke with the visitor and both guards, tried the closed gate and walked back to the plaza. |
+| Blossom Bridge | We reached the lookout without taking the tour, reloaded the saved memory and checked both return paths from the residential district and Sakura Grove. |
+| Companions | We tried Mango, a hen and an empty slot. Replaying the memory twice returned us to the Archive with the same balance. |
+| Gallery | The closed and restored gallery showed different facades. An unavailable reader left the chapter unfinished. After retrying, all six entries were readable and both illustrations replayed. |
+| Coast | We crossed between Starfish Cove and Lowwater Landing in both directions at three positions along the path. Movement stayed continuous on all six crossings. |
+
+A second city rebuild preserved the same 1,488 transforms and 204 box colliders. The art revision replaced the former blank layers by retiring 44 redundant details and restoring seven animated lights. The housing system is still pending. Device testing and a new Android build remain separate checks.
