@@ -13,6 +13,17 @@ The same beach has served three different purposes. These previews show the back
 
 Seeker wakes in Wrecklight Grotto and reaches the sand alone. Rescuing Mango brings a companion into the journey. The first Tide Core is traded for the red backpack. Brom supplies grenades for opening the path to Crown Pool.
 
+## Sword sweep and travel
+
+The original forward rectangle could hit while the visible sword pointed elsewhere. The active edge now rotates through a 160-degree arc. Between frames, the game checks intermediate blade positions and retains the hit list for the entire swing. The north cut passes over the hood. A second tap can reverse the cut or aim the next attack in a new direction.
+
+In Unity 6000.3.9f1 we used the production Guest entry and simulated mobile controls. The tests used two profiles.
+
+- **Fresh start.** Seeker left the grotto with the wooden sword, performed two attacks in each direction at a simulated 60 fps, and defeated both rescue crabs. All 112 active frames showed an attack pose and a blade.
+- **Prepared inventory and access.** At 30 fps, all 16 swings played the eight poses in alternating order. On 128 active frames the wooden sword tip matched the end of the collider within 0.015 world units. A queued north input during an east cut changed the following attack. All eight travel directions measured within 0.02 of the base speed of five units per second. A sword hit awakened each of the three coastal starfish bosses.
+
+These checks cover the editor. They do not establish mobile frame rates, full campaign balance or a new Android build.
+
 ## Rapid attack check
 
 A queued swing can start on the same frame the previous swing finishes. The renderer used to wait for a frame at rest. It now reads the start time of the accepted attack for both the body pose and the sword arc.
