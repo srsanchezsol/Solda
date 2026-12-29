@@ -13,6 +13,19 @@ The same beach has served three different purposes. These previews show the back
 
 Seeker wakes in Wrecklight Grotto and reaches the sand alone. Rescuing Mango brings a companion into the journey. The first Tide Core is traded for the red backpack. Brom supplies grenades for opening the path to Crown Pool.
 
+## Rapid attack check
+
+A queued swing can start on the same frame the previous swing finishes. The renderer used to wait for a frame at rest. It now reads the start time of the accepted attack for both the body pose and the sword arc.
+
+In Unity 6000.3.9f1, we launched the production scene through Guest mode and prepared a temporary save with the wooden sword, Mango and access to the three nests. On Wrecklight Beach, repeated mobile attack inputs produced four consecutive swings in each cardinal direction.
+
+| Simulation rate | Swings showing all eight poses | Frames with active sword hitbox | Missing attack pose or blade |
+| --- | ---: | ---: | ---: |
+| 30 fps | 16/16 | 128 | 0 |
+| 60 fps | 16/16 | 240 | 0 |
+
+In Pearl Nursery, Breaker Den and Crown Pool, we checked overlapping sprites and triggered each awakening with the sword. The starfish body draws above both travelers and the backpack. The warning effects remain above the body. The test used simulated taps in the editor. It does not measure device performance or verify a new APK.
+
 ## Reading a boss attack
 
 ![Recorded Pearl Beach encounter](../media/pearl.gif)

@@ -1,5 +1,11 @@
 # SOLDA changelog
 
+## Coastal combat animation · December 28, 2026
+
+- Fixed rapid taps that could deal damage while Seeker held the previous swing’s final pose. Buffered attacks now start their own animation clock.
+- Raised all three coastal starfish bosses above Seeker and Mango, softened their opening motion and added a brief reaction to damage. Quest notices wait during combat.
+- [Guest combat checks](docs/gameplay/README.md#rapid-attack-check) cover the Unity editor at two simulation rates. These changes postdate the Android QA build.
+
 ## Android QA 1.0.50 · December 28, 2026
 
 - Rebuilt Coast for ARM64 with Unity 6000.3.9f1 and a clean player cache. The UnityFS size check, APK signature, alignment and ZIP integrity checks passed.
