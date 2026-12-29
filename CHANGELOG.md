@@ -1,5 +1,10 @@
 # SOLDA changelog
 
+## Tidegate retries · December 29, 2026
+
+- A defeat against normal Octavian before the first city visit now returns Seeker to Tidegate with two hearts. The destination survives closing the game on the defeat screen.
+- Added a direction cue and timing bar for the throw and sword windows. Mango now follows the shrine floor. [Guest playtest](docs/gameplay/README.md#tidegate-retries)
+
 ## Pearl Beach and saved hearts · December 29, 2026
 
 - Kept the arrival view inside the painted shoreline at Pearl Beach and the walking view inside the narrower stairs to Bell Heights.

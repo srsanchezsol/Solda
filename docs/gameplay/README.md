@@ -249,3 +249,26 @@ The Guest playtest used the production scene in Unity 6000.3.9f1 with Android se
 | Climb toward Bell Heights and return | The stairway is narrower than the summit. On the way up and back down, the right edge stayed within the painted strip. |
 | Resume a Guest adventure | After the save loaded, the health component used to refill the meter on its first active frame. Returning with one heart now preserves one heart. A separate half-heart fixture kept half a heart. |
 | Start a new adventure | Seeker woke in the grotto with three hearts. |
+
+## Tidegate retries
+
+In the normal encounter, follow the rim cue, throw a Star Grenade when the mouth opens and strike while Octavian is stunned. The bar fills during the warning and drains during the action window. The two ink attacks now start their initial delays when combat begins, so breaking jars on the bridge will not use up that time.
+
+The tentacles have two separate contact checks. Seeker can reach a tentacle with a sword from the stone rim. Brushing its invisible sword target used to cost half a heart even on clear stone. Body contact now follows the rendered tentacle. A sideways cut can also reach a smaller enemy without bouncing off the edge of the pool first.
+
+We used the production scene in Unity 6000.3.9f1 on macOS with Android selected, automated inputs and isolated Guest saves.
+
+| Check | Observation |
+| --- | --- |
+| Walk from the grotto after clearing the coastal gates | Seeker reached Tidegate on foot and entered the shrine. |
+| Stop Play while defeated and resume through Opening V3 | Revive returned Seeker and Mango to the tree with two hearts. Nine shards and two grenades remained. |
+| Retry with no grenades in the backpack | A shrine pickup supplied a throw. Four sword hits reduced Octavian’s health from 16 to 12. |
+| Leave two half hearts uncollected on the bridge | Both were still there on the next visit. Walking over them restored one full heart. |
+
+The final retry started with a wooden sword and zero stored grenades. Seeker defeated both small enemies, used four arena charges and finished with two hearts. We left before collecting the main reward. The chest and Moonbag were still present on re-entry and the boss stayed defeated. The first heart container increased capacity to four. After purifying the spring, Seeker walked back to Captain Oren, declined the first trip and accepted the next one. The ferry reached Seeker Harbor and control returned after the arrival dialogue.
+
+We reopened that save at the harbor, checked the Moonbag icon in Astral and applied lethal damage in a separate copy. The city rule took priority. Seeker returned to Solda Plaza with one heart and 15 of 16 shards. The game rounds the ten percent loss down to whole shards.
+
+In a separate older Guest save, the spring had been restored but the journal still sent Seeker back to Two Rivers. The completed list now reflects the recorded victory. A Window Seat and A Smith on Holiday use portraits of Penny and Brom. Opening the map from either the Tidegate or Octavian entry highlights the shrine entrance. Returning restores the selected quest.
+
+This completed a Guest journey started from a new save across multiple Editor sessions. It included pauses, failed attempts and reloads. Touch controls, uninterrupted play and frame pacing still need a physical Android run.
