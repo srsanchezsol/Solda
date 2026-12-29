@@ -156,3 +156,15 @@ We reopened the production scene in Unity 6.3 LTS with the Android target and en
 - Rift wins alone left the invitation locked. A single Normal chess win made it available while the gallery was still closed. Deleting a test copy and loading a separate Guest adventure kept their rewards separate.
 
 We staged the victory records instead of replaying each boss. Three distinct Normal wins are currently available. We simulated the fourth and fifth records to check the later reward logic. Physical Android controls and wallet switching still need a device test. This entry documents editor testing and has no associated APK.
+
+## Normal progression
+
+The previous gallery test started with the wins already recorded. This follow-up began in the city with zero wins and followed the quest through all three available Normal encounters in one isolated Guest session.
+
+- We declined a trade, checked the balance, accepted it once and handed out three invitations. The protest sign cycled through three frames and changed at the story cue without any exceptions.
+- We checked that the plaza pickup appeared after its clue and disappeared on collection. The journal now points to landmarks players can see and updates as they advance through town.
+- After the first encounter, we opened the chest and waited for the first-find animations to finish. We played through the chessboard and town encounters, used all three gallery switches and walked through the open door. The save contained one opening gift.
+
+In a separate session we loaded the earned save, completed the garden lesson and collected the third reward once. A second conversation left its count at one. We also moved a storefront in the editor and checked that its interaction point followed after saving and reopening. We restored the original placement.
+
+All 119 automated checks in the city run passed in the production scene through Opening V3 and Guest mode in Unity 6.3 LTS, with Android selected and a 2160 × 1080 Game view. The test positioned the player between districts and used scripted combat inputs with damage protection in the first encounter. It checks quest progression and persistence. It does not measure combat difficulty, physical touchscreen input or wallet switching. The two later reward thresholds still need their encounters. No APK accompanied this check.

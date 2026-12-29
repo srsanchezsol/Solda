@@ -1,5 +1,10 @@
 # SOLDA changelog
 
+## Normal progression · December 28, 2026
+
+- Fixed a protest animation that tried to read a missing frame. Made a quest pickup visible against the plaza scenery and corrected directions in the journal.
+- [One Guest adventure](docs/gameplay/README.md#normal-progression) now covers all three available Normal wins and the gallery opening without staging the victories.
+
 ## Seeker Eden · December 28, 2026
 
 - Opened a walking route west from Blue Bird Plaza to the art gallery and Panda Garden.
