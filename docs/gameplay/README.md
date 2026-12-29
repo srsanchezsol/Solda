@@ -116,7 +116,7 @@ We still need an uninterrupted device playthrough and a separate check of the op
 
 A confirmed voyage from Lowwater Landing brings Seeker to the pier. Walk north across the compass mosaic and canal bridge, pass between the shops and continue into the plaza. Walk south to reach the same pier and speak to the captain for the return trip.
 
-In Unity 6.3 LTS, temporary Guest profiles with the voyage unlocked exercised this route in the production scene. The camera kept its 7.2 orthographic size across the street in both directions. All four market counters offered their respective interactions. Reloading the recorded checkpoint restored the promenade position. The shore loop paused, resumed and stopped on departure.
+In Unity 6.3 LTS, temporary Guest profiles with the voyage unlocked exercised this route in the production scene. The original playtest measured an orthographic size of 7.2 in both directions. The [later camera pass](#city-and-coast-camera) widened that view. All four market counters offered their respective interactions. Reloading the recorded checkpoint restored the promenade position. The shore loop paused, resumed and stopped on departure.
 
 These checks used landscape Game views at 1920 × 1080 and 2160 × 1080. Device performance, wallet sessions and purchases remain untested.
 
@@ -185,3 +185,17 @@ We tested the production scene in Unity 6000.3.9f1 with Android selected and a 2
 | Start a new Guest adventure | Seeker woke in the grotto without the previous credits, chapters or cap. |
 
 The return visit used a prepared chase outcome. Physical touch controls, audio on a Seeker and switching live wallet profiles remain device checks.
+
+## City and coast camera
+
+In the production scene, Unity 6.3 LTS at 2160 × 1080 loaded separate Guest checkpoints through the title screen. The camera held its arrival view while Seeker stood still and settled after movement. The table gives orthographic half-heights in world units.
+
+| Location | Earlier walking view | Updated walking view |
+| --- | ---: | ---: |
+| Wrecklight coast | 7.80 | 9.36 |
+| Seeker Harbor and market | 7.20 | 9.72 |
+| Seeker Eden, gallery and Magic Paradise | 7.20 | 9.72 |
+
+The city uses its own 35% increase. The general increase is 20%. The painted boundary limits the view in smaller rooms. At Tidegate, the camera held 14.115 during a walk away from and back to the starting point. The Guest exit control cleared the star above the doorway.
+
+After saving and reopening the production scene, both street facades shared the same baseline. The first return check stopped walking short of the threshold. A timed walk crossed the Magic Paradise entrance and returned to the street. The original city checkpoint resumed separately. These checks cover the Editor. Physical phone testing remains open.

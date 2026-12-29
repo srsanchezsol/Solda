@@ -1,5 +1,10 @@
 # SOLDA changelog
 
+## City and coast camera · December 29, 2026
+
+- Widened the walking view on the coast and in the city. The framing at Tidegate keeps the whole tree and Octavian’s doorway visible while Seeker moves.
+- Realigned the Magic Paradise facade with the street threshold. The [camera and doorway checks](docs/gameplay/README.md#city-and-coast-camera) cover both directions of travel.
+
 ## After Six · December 29, 2026
 
 - Opened Magic Paradise and added an optional story to the gallery district. Players can revisit two illustrated scenes in the inventory Archive.
