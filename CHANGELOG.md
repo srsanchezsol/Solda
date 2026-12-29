@@ -1,5 +1,10 @@
 # SOLDA changelog
 
+## Seeker Harbor · December 28, 2026
+
+- Connected the landing pier, canal bridge and market to the plaza on foot.
+- Checked the [round trip from Lowwater Landing](docs/gameplay/README.md#seeker-harbor) in Unity with isolated Guest saves.
+
 ## Walking the coast · December 28, 2026
 
 - Kept the camera on a continuous stretch of painted ground across the Lowwater Landing and Coral Pass boundary.
