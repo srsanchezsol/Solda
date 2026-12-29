@@ -1,5 +1,11 @@
 # SOLDA changelog
 
+## Walking the coast · December 28, 2026
+
+- Kept the camera on a continuous stretch of painted ground across the Lowwater Landing and Coral Pass boundary.
+- Held a wide shot through the Bell Heights sequence and deferred the companion dialogue until the last swing finished.
+- Checked [six connections in both directions](docs/gameplay/README.md#walking-the-coast) with a temporary Guest profile in Unity.
+
 ## Sword sweep and diagonal travel · December 28, 2026
 
 - Replaced the stationary sword box in Seeker’s main adventure with a rotating blade. The north cut crosses above the hood, and consecutive attacks can reverse or turn toward the next input.
