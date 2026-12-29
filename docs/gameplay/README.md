@@ -13,6 +13,20 @@ The same beach has served three different purposes. These previews show the back
 
 Seeker wakes in Wrecklight Grotto and reaches the sand alone. Rescuing Mango brings a companion into the journey. The first Tide Core is traded for the red backpack. Brom supplies grenades for opening the path to Crown Pool.
 
+## Walking the coast
+
+In Unity 6000.3.9f1, we opened the production scene through Guest mode and prepared a temporary profile with access to the coast. Each check started near a boundary. Seeker crossed it on foot with directional input at 30 simulation frames per second.
+
+| Route | Result at 2160 × 1080 |
+| --- | --- |
+| Resting Beach ↔ Pearl Beach ↔ Brom’s Retreat | Four crossings, no position resets |
+| Pearl Beach ↔ Bell Heights | Both directions, no position resets |
+| Starfish Cove ↔ Lowwater Landing ↔ Coral Pass ↔ Windward Cliffs | Six crossings, no position resets |
+
+On the first pass the camera jumped up to 5.85 world units in one frame between Lowwater and Coral Pass. After both sides used the same ground limits, the largest measured step there was 0.17 in each direction. Seeker moved at most 0.20 units per frame.
+
+At Bell Heights, one notice stayed queued while the two plates played their notes. The puzzle finished with two matches and the Bell Heights notice appeared after the final swing. These checks cover the editor route. Device performance and other save profiles still need testing.
+
 ## Sword sweep and travel
 
 The original forward rectangle could hit while the visible sword pointed elsewhere. The active edge now rotates through a 160-degree arc. Between frames, the game checks intermediate blade positions and retains the hit list for the entire swing. The north cut passes over the hood. A second tap can reverse the cut or aim the next attack in a new direction.
