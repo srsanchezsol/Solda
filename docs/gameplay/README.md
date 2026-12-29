@@ -199,3 +199,17 @@ In the production scene, Unity 6.3 LTS at 2160 × 1080 loaded separate Guest che
 The city uses its own 35% increase. The general increase is 20%. The painted boundary limits the view in smaller rooms. At Tidegate, the camera held 14.115 during a walk away from and back to the starting point. The Guest exit control cleared the star above the doorway.
 
 After saving and reopening the production scene, both street facades shared the same baseline. The first return check stopped walking short of the threshold. A timed walk crossed the Magic Paradise entrance and returned to the street. The original city checkpoint resumed separately. These checks cover the Editor. Physical phone testing remains open.
+
+## Harbor and city artwork
+
+In Unity 6000.3.9f1 with Android selected, we saved and reopened the production scene. We entered Guest from the opening menu at 2160 × 1080 using an isolated city checkpoint. The route started at Captain Oren, crossed the compass and canal, passed between the workshops, and continued through Market Avenue to the Blue Bird podium and Fox Post. We walked back around the koi fountain to Oren using the on-screen stick. The walking camera returned to 9.72.
+
+| Check | Observed in the editor |
+| --- | --- |
+| Connected streets | The walking grid reached 25 markers with 93 solid obstacles, including the additional guest. |
+| Fountain | All 16 water frames played. Pausing held the frame and resuming advanced it. Seeker passed behind the fish and appeared in front of the rim. |
+| Harbor | Both boats moved normally and held still with reduced motion enabled. Equipping and removing a companion changed the follower. |
+| Interactions | Separate checks at 13 contact points opened and closed dialogue, including the workshops, Fox Post, the bench and the daily speaker. |
+| Editing | Reapplying the artwork preserved the placement of a moved orange tree and its collider. We then restored its original location. |
+
+The art pass changed 59 visuals, combined 51 older details into larger illustrations and added 56 supporting layers. The connected district retained its 143 box colliders. The generated images occupy about 115 MiB as raw RGBA. Device memory use and frame rate still need an Android hardware check.
