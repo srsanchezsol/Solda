@@ -1,5 +1,10 @@
 # SOLDA changelog
 
+## Pearl Beach and saved hearts · December 29, 2026
+
+- Kept the arrival view inside the painted shoreline at Pearl Beach and the walking view inside the narrower stairs to Bell Heights.
+- Fixed an unintended refill when a Guest resumed with low health. [Camera and health checks](docs/gameplay/README.md#pearl-beach-and-saved-hearts)
+
 ## Astral inventory and city errands · December 29, 2026
 
 - The red backpack now opens Astral directly. Players can still reach the full backpack and Archive.
