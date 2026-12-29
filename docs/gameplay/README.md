@@ -119,3 +119,25 @@ A confirmed voyage from Lowwater Landing brings Seeker to the pier. Walk north a
 In Unity 6.3 LTS, temporary Guest profiles with the voyage unlocked exercised this route in the production scene. The camera kept its 7.2 orthographic size across the street in both directions. All four market counters offered their respective interactions. Reloading the recorded checkpoint restored the promenade position. The shore loop paused, resumed and stopped on departure.
 
 These checks used landscape Game views at 1920 × 1080 and 2160 × 1080. Device performance, wallet sessions and purchases remain untested.
+
+## Market Avenue
+
+The walk north from Seeker Harbor now passes through Market Avenue. Seven interactions are available along the street. The general store sells bread and ammunition and buys coastal materials. The first city visit changes where ordinary defeats return the player.
+
+In the production scene on Unity 6.3 LTS with the Android target, an isolated Guest profile walked from the pier to the plaza and back. A bomb, three arrows, bread and a material sale changed the balance from 45 to 36 shards. The checkpoint kept the new balance. Separate defeat checks returned the player with two hearts before reaching town and one heart in town after visiting it.
+
+The coast checks covered shallow-water feedback in seven areas, the archer's ranged attack, a sandfish dodge, a returning crab and the shell channels opening one section at a time. The water now travels away from the roots. Landing after a boss fight kept the camera wide until movement resumed.
+
+The checks used a 2160 × 1080 Game view, temporary Guest saves, staged progression and a mix of game input and direct calls to gameplay handlers. A continuous device playthrough, wallet sessions and final balance still need testing. This entry covers the private development scene and does not certify an Android build.
+
+## Blue Bird Plaza and Fox Post
+
+From the pier, Seeker can walk through the market, cross the plaza and continue north into the civic district. The first Fox Post delivery sends the player across the square and back. The journal follows each handoff.
+
+In Unity 6.3 LTS with the Android target, we reopened the production scene and walked the Guest route in both directions. The route check reached 25 markers from the pier with the visiting character's collision enabled. In Play Mode, all 13 interaction points across the avenue and square offered their intended conversations or services.
+
+Cancelling each handoff left the delivery at its previous step. Completing it advanced the journal and save together. We restored all three checkpoints and reopened a completed Guest save from the title screen. Cancelling deletion preserved an isolated copy. Confirming deletion on test data let a new Guest start at step zero.
+
+We simulated six local days and saw one active crier each day. When the day changed during a speech, the next crier waited for the conversation to finish. A visitor's collision stayed off until Seeker moved clear.
+
+These checks used temporary saves, staged progress and a 2160 × 1080 landscape Game view. Physical Android controls, six real days of rotation and wallet profile changes still need testing. This entry records editor playtests only.
