@@ -168,3 +168,20 @@ The previous gallery test started with the wins already recorded. This follow-up
 In a separate session we loaded the earned save, completed the garden lesson and collected the third reward once. A second conversation left its count at one. We also moved a storefront in the editor and checked that its interaction point followed after saving and reopening. We restored the original placement.
 
 All 119 automated checks in the city run passed in the production scene through Opening V3 and Guest mode in Unity 6.3 LTS, with Android selected and a 2160 × 1080 Game view. The test positioned the player between districts and used scripted combat inputs with damage protection in the first encounter. It checks quest progression and persistence. It does not measure combat difficulty, physical touchscreen input or wallet switching. The two later reward thresholds still need their encounters. No APK accompanied this check.
+
+## After Six
+
+Seeker and Mango can walk into Magic Paradise from the same street as the gallery. Its 18 machines use only adventure Shards and free turns. Players can finish restoring the gallery without using a machine or following the new storyline.
+
+We tested the production scene in Unity 6000.3.9f1 with Android selected and a 2160 × 1080 Game view. Opening V3 started Guest mode with isolated copies of earlier saves. The checks placed Seeker near selected interactions, used directional input across both doorways and exercised the automatic walk to each machine.
+
+| Check | Observed in Play mode |
+| --- | --- |
+| Return with an earlier Normal win | Seeker entered the ruins before accepting the restoration quest. |
+| Open the gallery without a spin | The last mirror match armed the third switch. The player received one cap and could switch back to the hood. |
+| Interrupt two spins in separate sessions | The story credit survived a restart. A paid result reopened with the same symbols and balance. Closing it caused no second debit. |
+| Start with zero Shards | All 18 machines blocked paid spins. The free story turn remained available. |
+| Read the Archive | Six entries opened. Replaying both illustrations left the player position, balance and chapter progress unchanged. |
+| Start a new Guest adventure | Seeker woke in the grotto without the previous credits, chapters or cap. |
+
+The return visit used a prepared chase outcome. Physical touch controls, audio on a Seeker and switching live wallet profiles remain device checks.

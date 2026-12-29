@@ -6,6 +6,7 @@
 | Coastal progression | [Guest playtests](docs/gameplay/README.md) | Repeat the full Guest route on device without editor pauses and check the optional sword |
 | City exploration | [Market and plaza playtests](docs/gameplay/README.md#blue-bird-plaza-and-fox-post) | Check dialogue layout, daily rotation and profile changes on device |
 | Gallery and garden | [Seeker Eden playtest](docs/gameplay/README.md#seeker-eden) | Verify the fourth and fifth victories when their encounters are playable |
+| After Six | [Guest save and replay checks](docs/gameplay/README.md#after-six) | Repeat the doorways, cabinet taps and Archive controls on a physical phone |
 | Solana Mobile | [Devnet adapter](docs/architecture/README.md) | Verify approval, rejection, timeout and reconnect on device |
 | Build history | [Android manifest catalog](docs/development-history/README.md) | Pair the next signed package with its exact source revision |
 
