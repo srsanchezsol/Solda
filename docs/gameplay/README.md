@@ -141,3 +141,18 @@ Cancelling each handoff left the delivery at its previous step. Completing it ad
 We simulated six local days and saw one active crier each day. When the day changed during a speech, the next crier waited for the conversation to finish. A visitor's collision stayed off until Seeker moved clear.
 
 These checks used temporary saves, staged progress and a 2160 × 1080 landscape Game view. Physical Android controls, six real days of rotation and wallet profile changes still need testing. This entry records editor playtests only.
+
+## Seeker Eden
+
+From the harbour, walk through the market to Lina in Blue Bird Plaza, then follow the paving west. Sr Sanchez has three portraits to restore. The loan mirror prepares each match, and a switch outside the gallery completes it. A separate invitation leads north to Solana Sensei.
+
+### What we checked
+
+We reopened the production scene in Unity 6.3 LTS with the Android target and entered Guest mode through Opening V3. We used isolated saves and a 2160 × 1080 landscape Game view. We walked the route in sections and positioned Seeker at individual interaction points for some checks.
+
+- With staged Normal victories, each cancelled switch kept its match. Confirming consumed it once. The third switch opened the gallery and awarded one cap. A saved gallery without the gift receipt also received one cap on return.
+- The window display appeared whether the letter arrived before or after the opening. We equipped the cap, reloaded a save and switched back to the hood.
+- We completed the Stillwater Step lesson, crossed the red bridge in both directions and resumed at the reading terrace. A collision from Royal Bridge had stopped the first crossing. Each bridge now uses its own district’s collision.
+- Rift wins alone left the invitation locked. A single Normal chess win made it available while the gallery was still closed. Deleting a test copy and loading a separate Guest adventure kept their rewards separate.
+
+We staged the victory records instead of replaying each boss. Three distinct Normal wins are currently available. We simulated the fourth and fifth records to check the later reward logic. Physical Android controls and wallet switching still need a device test. This entry documents editor testing and has no associated APK.
