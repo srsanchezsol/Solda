@@ -111,3 +111,11 @@ On December 28, 2026 we started with an empty Guest save in the production scene
 | Recovery and rewards | Reopening Guest before purification preserved the victory and one Moonbag. The chest increased maximum health from three to four. Declining the altar left the spring unchanged. Confirming it restored the spring. The next death led to the city. |
 
 We still need an uninterrupted device playthrough and a separate check of the optional marked arm reward. These observations apply to the private development project. The public source snapshot and the earlier Android package have their own test records.
+
+## Seeker Harbor
+
+A confirmed voyage from Lowwater Landing brings Seeker to the pier. Walk north across the compass mosaic and canal bridge, pass between the shops and continue into the plaza. Walk south to reach the same pier and speak to the captain for the return trip.
+
+In Unity 6.3 LTS, temporary Guest profiles with the voyage unlocked exercised this route in the production scene. The camera kept its 7.2 orthographic size across the street in both directions. All four market counters offered their respective interactions. Reloading the recorded checkpoint restored the promenade position. The shore loop paused, resumed and stopped on departure.
+
+These checks used landscape Game views at 1920 × 1080 and 2160 × 1080. Device performance, wallet sessions and purchases remain untested.
