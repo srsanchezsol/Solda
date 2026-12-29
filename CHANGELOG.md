@@ -1,5 +1,10 @@
 # SOLDA changelog
 
+## Harbor and city artwork · December 29, 2026
+
+- Updated the harbor, workshop fronts, market fountain and Blue Bird Plaza along the [walk from Captain Oren to Fox Post](docs/gameplay/README.md#harbor-and-city-artwork).
+- Kept the shop and conversation points in place. Fixed the city editing tool so it can resolve the connected districts when previewing placements.
+
 ## City and coast camera · December 29, 2026
 
 - Widened the walking view on the coast and in the city. The framing at Tidegate keeps the whole tree and Octavian’s doorway visible while Seeker moves.
