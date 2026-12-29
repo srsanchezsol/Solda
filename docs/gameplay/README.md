@@ -238,3 +238,14 @@ Tap the red backpack to see Seeker’s equipment in Astral. **Backpack** opens t
 In Blue Bird Plaza, Nell has a problem with a whistle. A second errand sends Seeker to the market fountain. Both are optional. Players can leave a conversation or try another answer.
 
 We tested these changes in the production scene through Opening V3 and Guest in Unity 6000.3.9f1 on macOS. An ammunition grant brought the arrow count from three to four while the inventory was open. The new count and equipped companion survived a restart. With a separate Guest save, both errands paid once and remained complete after a reload. These checks used isolated saves and scripted interaction in the Editor. Physical Android testing remains open.
+
+## Pearl Beach and saved hearts
+
+The Guest playtest used the production scene in Unity 6000.3.9f1 with Android selected. Each run used its own local save. These are Editor observations, with a device run still pending.
+
+| Check | Observation |
+| --- | --- |
+| Arrive at Pearl Beach | With a 2:1 view, the camera held a wide shot while Seeker stood still. Both edges stayed inside the beach art. Walking brought the camera closer. |
+| Climb toward Bell Heights and return | The stairway is narrower than the summit. On the way up and back down, the right edge stayed within the painted strip. |
+| Resume a Guest adventure | After the save loaded, the health component used to refill the meter on its first active frame. Returning with one heart now preserves one heart. A separate half-heart fixture kept half a heart. |
+| Start a new adventure | Seeker woke in the grotto with three hearts. |
