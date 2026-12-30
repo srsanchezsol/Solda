@@ -1,5 +1,11 @@
 # SOLDA changelog
 
+## The Rift at Seeker Harbor · December 30, 2026
+
+- Restoring the coastal spring unlocks normal and corrupted expeditions at the harbor. The cleared shrine stays peaceful. Each rematch takes place inside the Rift.
+- Fixed a movement lock in the first room and kept the camera inside the artwork. [How we checked progression and combat](docs/gameplay/README.md#the-rift-at-seeker-harbor)
+- Restored the Rift boss health bar and refreshed the grenade counter on each spend. The private Android 1.0.53 build passed archive, signature, alignment and clean installation checks on an Android 15 ARM64 emulator. [Build record](docs/development-history/README.md)
+
 ## Kingdom paths and the ranch chase · December 30, 2026
 
 - Seeker can walk from Mirador to the ranch or the Coliseum forecourt. On the other side of town, a hollow oak leads to a visit with Mango.
