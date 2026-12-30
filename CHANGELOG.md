@@ -1,5 +1,10 @@
 # SOLDA changelog
 
+## Kingdom paths and the ranch chase · December 30, 2026
+
+- Seeker can walk from Mirador to the ranch or the Coliseum forecourt. On the other side of town, a hollow oak leads to a visit with Mango.
+- In Guest playtests, leaving the chase preserved the search. Winning changed the objective to escort, and repeating a performance left the currency balance unchanged. [Playtest steps and limits](docs/gameplay/README.md#kingdom-paths-and-the-ranch-chase)
+
 ## A first trip to Panda Garden · December 30, 2026
 
 - One Guest save made it from the opening through both altars, normal Octavian and the ferry to Panda Garden. [Route and recovery checks](docs/gameplay/README.md#one-save-from-shipwreck-to-panda-garden)

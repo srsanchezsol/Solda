@@ -454,3 +454,22 @@ An incoming hit used to blink the player sprite off. In a crowded fight at Starf
 At 30 simulated frames per second we sent 52 quick presses per direction. Each direction produced eight visible cuts including four return swings. All 258 sampled frames with an active sword collider showed the blade. Opening and closing Astral during a buffered attack left Seeker idle. In a separate damage test, ten of the 40 active frames overlapped the flash. The blade remained visible throughout. A lethal hit can still interrupt a wind-up before it makes contact.
 
 The complete route and the focused replays used different revisions of the editor code. The harbor and combat changes came after Android build 1.0.51. A physical phone run and the optional marked-arm sword route remain open.
+
+## Kingdom paths and the ranch chase
+
+December 30, 2026 · Unity 6 Play Mode · Android target
+
+We started the regular game in Guest mode with isolated saves. We used checkpoints between tests. The walks below used movement input across the boundaries.
+
+| Check | Result |
+| --- | --- |
+| Walk down Sunflower Lane to Mirador and return | Seeker crossed the steps in both directions. We also walked between Mirador and the Coliseum forecourt. |
+| Cross Blossom Bridge, then walk into the oak | The eastern path stayed continuous. The oak led inside. The south exit returned to the grove. |
+| Start the ranch chase and leave before victory | The search stayed active. The next encounter began at 12 enemy health. |
+| Repeat the encounter using movement and sword input | Seeker won, returned to the grove with the escort objective and could take the reward to the incubator. |
+| Reload a completed ranch save | One companion, its name, its equipped slot, the selected title and the pasture settings survived. |
+| Replay the performance in the forecourt | The wallet read 35 before and after the encore. Registration and arena entry are still closed. |
+
+We tested the shrine with prepared progression. Six successful Dragon’s Head shots cleared six separate obstacles. The chest could be opened while the sword was locked. With the three-tree and ten-heart conditions supplied in the test save, the draw succeeded. A reload showed one weapon and an open chest. Earning all the prerequisites from a new save remains unverified.
+
+These results cover the working Unity project. The public Android build catalog predates this test. Physical phone controls, screen framing and the full campaign route still need a separate pass.
