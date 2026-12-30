@@ -410,3 +410,23 @@ We used automated inputs in the production Unity scene with Android as the build
 - **Companions.** After three successful throws we tested staying home and traveling together. The pair walked through Blue Bird Plaza to visit Sensei.
 
 The campaign currently has three distinct Normal Rug Sellers. We used a separate simulated record with the drawing completed to test the last two school ranks. The four- and five-victory requirements still apply.
+
+## The walk from Tidegate to sword school
+
+We used automated inputs in the production scene in Unity 6000.3.9f1, with Android selected as the build target. Two Guest saves covered different stretches of the journey.
+
+**A second chance on the beach.** A new guest lost the first fight against the crabs. Seeker woke in the grotto with two hearts. On the next attempt the player rescued Mango, chose a reply and walked away with a companion.
+
+**A trip inland.** A separate save began at Tidegate with two hearts, no bombs and no Dodge Roll. Seeker broke a supply pot, recovered a heart and beat Octavian. A second interaction at the chest left a single victory receipt. After purifying the spring, Seeker sailed with Oren and walked to Panda Garden. A small step sideways helped clear the landing at the harbor. We will check that approach again on a phone.
+
+**After reloading.** The save retained four hearts, the scroll, three successful dodges and Dodge Roll. Luffa’s Promise stayed equipped, and the original cave weapon remained in the inventory.
+
+The combat driver could read the boss phase. This test checks progression and saves. A complete run from the opening with touch controls is still on the device checklist.
+
+### Kingdom on Android
+
+On an Android 15 ARM64 emulator we installed Kingdom 1.0.51 (code 10) from scratch. A system dialog for Digital Wellbeing interrupted the first launch. After we dismissed it, tapping the movie left it playing and the Skip button opened the title screen.
+
+We used touch commands to start a new Guest game, collect the sword, talk to Toly twice and break two pots. One dropped a heart. Seeker defeated both crabs on the beach. We chose the banana reply, finished the conversation and closed the process. On the next cold start, Guest resumed on the beach with Mango and the sword. The rescue stayed complete. Back in the grotto, Toly was gone.
+
+The emulator ran without sound. Audio, performance on a physical Seeker and the full trip to the city on a single save still need a device test.

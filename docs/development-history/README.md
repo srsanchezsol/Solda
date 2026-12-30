@@ -1,4 +1,4 @@
-# From the first launcher to the coast
+# From the first launcher to the Kingdom
 
 [Android fingerprints](android.csv) · [Public source history](https://github.com/srsanchezsol/Solda/commits/main/)
 
@@ -14,6 +14,8 @@
 | December 27 | Gameplay captures and test logs | Opening V3, the coastal route, three starfish encounters, water flow and Veyr appear in the development build. |
 | December 28 | Android 15 ARM64 emulator | Coast 1.0.49 (code 8) passed signature and package checks. A clean install reached the title, Guest shipwreck, waking dialogue and touch movement in the grotto. |
 | December 28 | Android 15 ARM64 emulator | Coast 1.0.50 (code 9) installed cleanly. The exported and installed APKs had identical SHA-256 hashes. |
+| December 29 | After Six QA manifest | The export reused version 1.0.48.1 (code 7). Its SHA-256 distinguishes it from earlier builds with the same version. It passed a clean install and cold start on an Android 15 ARM64 emulator. |
+| December 30 | Kingdom 1.0.51 (code 10) | We checked the APK signature, alignment and archive integrity. The exported package and the APK installed on a clean Android 15 ARM64 emulator had the same SHA-256. |
 
 Dates use Mexico City time for Git milestones. Archive dates describe when files were collected. A blank date means the original archive date is unknown. The rows above do not assign an APK to a commit by date.
 
@@ -21,7 +23,7 @@ Dates use Mexico City time for Git milestones. Archive dates describe when files
 
 The two launchers report the same Android version and code. Their SHA-256 digests differ. The same happens with two recovered betas and with Coast 48.1 and Opening V3. Each row represents one distinct file. Labels describe the archive, while version and code come from each Android manifest.
 
-The inventory includes 11 historical packages and seven QA packages. A separate crash diagnostic stays private. No binary in this list has been cleared for distribution through this page.
+The inventory includes 11 historical packages and 10 QA packages. A separate crash diagnostic stays private. No binary in this list has been cleared for distribution through this page.
 
 ## How to check a copy
 
