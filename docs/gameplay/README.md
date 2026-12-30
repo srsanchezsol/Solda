@@ -303,3 +303,17 @@ We started from the opening in Unity 6000.3.9f1 at 2160 × 1080, using a copy of
 | North from Blossom Bridge | Seeker reached the four house fronts, used the directory, checked the registry and gate, and walked back to the plaza. The gate stayed closed for a guest without a registered home. |
 
 In a separate check, we set the garden invitation and gallery restoration flags on an isolated save. After a restart, the garden welcome did not repeat. A second gallery visit left exactly one cap in the inventory. Earning those unlocks through the full quest chain and testing touch controls on a physical Android device remain open.
+
+## Walking from Coral Pass to Tidegate
+
+At the north end of Coral Pass, the original camera changed its orthographic half-height by 4.29 world units in one frame. Seeker kept walking. The camera now follows a continuous corridor and eases into the puzzle view. Two strips of the existing paving cover the lower edge of the approach to the tree.
+
+We saved and reopened the production scene in Unity 6000.3.9f1 and launched three isolated Guest runs through the title screen. The checks placed Seeker near each route, then used the movement stick to cross the boundaries. We sampled 3,176 frames at 30 simulated frames per second, including 34 crossings in both directions and quick reversals.
+
+| Check | Result |
+| --- | --- |
+| Hammock, Pearl Beach and Brom’s Retreat | The neighbouring crab or clam stayed visible. Only enemies in the occupied stretch could attack. |
+| Coral Pass to Windward Cliffs | On the repeated 18:9 northbound approach the largest single-frame zoom change was 0.161 world units. Seeker moved at most 0.20 units per frame. |
+| Windward Cliffs to Tidegate | The camera stayed within the painted ground at 16:9, 18:9 and 20:9. The settled view included the tree in all three projections. |
+
+The Android player scripts compiled. These were Editor checks with simulated camera aspects. A physical Android playtest remains open.

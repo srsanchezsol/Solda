@@ -1,5 +1,10 @@
 # SOLDA changelog
 
+## Walking from Coral Pass to Tidegate · December 29, 2026
+
+- Approaching the hammock or leaving Pearl Beach keeps nearby enemies in view. Crossing a boundary no longer resets a living crab's position or health.
+- The camera eases into the shell puzzle and out toward the tree. The path continues beneath the southern edge of the panorama. [Guest crossing checks](docs/gameplay/README.md#walking-from-coral-pass-to-tidegate)
+
 ## Artists’ Lane and the residential district · December 29, 2026
 
 - Walk west from Blue Bird Plaza to the swallow mosaic or follow Blossom Bridge north to four houses and the public address directory. [Guest route and access checks](docs/gameplay/README.md#the-residential-district)
