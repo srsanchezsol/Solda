@@ -2,7 +2,8 @@
 
 | Milestone | Evidence | Next check |
 | --- | --- | --- |
-| Android opening | [Kingdom 1.0.51](docs/gameplay/README.md#kingdom-on-android) and [V3 captures](README.md) | Repeat a cold start on a physical Seeker |
+| Android opening | [Rift 1.0.53](docs/gameplay/README.md#the-rift-at-seeker-harbor) and [V3 captures](README.md) | Repeat a cold start on a physical Seeker |
+| Rift expeditions | [Guest route and Android 1.0.53](docs/gameplay/README.md#the-rift-at-seeker-harbor) | Play the full encounter on a physical phone with two different loadouts and compare supplies spent. |
 | Coastal progression | [One Guest save from the opening to Panda Garden](docs/gameplay/README.md#one-save-from-shipwreck-to-panda-garden) | Repeat on a physical phone, check the optional sword and inspect counterattacks while taking damage |
 | City exploration | [Market and plaza playtests](docs/gameplay/README.md#blue-bird-plaza-and-fox-post) | Check dialogue layout, daily rotation and profile changes on device |
 | Kingdom paths | [Ranch chase and Guest reloads](docs/gameplay/README.md#kingdom-paths-and-the-ranch-chase) | Repeat on an Android phone and confirm a campaign route to the full shrine requirements. |

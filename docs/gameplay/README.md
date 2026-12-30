@@ -473,3 +473,17 @@ We started the regular game in Guest mode with isolated saves. We used checkpoin
 We tested the shrine with prepared progression. Six successful Dragon’s Head shots cleared six separate obstacles. The chest could be opened while the sword was locked. With the three-tree and ten-heart conditions supplied in the test save, the draw succeeded. A reload showed one weapon and an open chest. Earning all the prerequisites from a new save remains unverified.
 
 These results cover the working Unity project. The public Android build catalog predates this test. Physical phone controls, screen framing and the full campaign route still need a separate pass.
+
+## The Rift at Seeker Harbor
+
+In the working Unity project, walking up the pier and east past the crane leads to the portal. Restoring the spring opens Starfish Cove in Normal Rifts and Corrupted Rifts. Cardan keeps its own tree requirement.
+
+We used isolated Guest saves and the regular opening in Unity 6000.3.9f1. Our first run exposed a bug. Seeker entered the room, but the harbor still checked every step against its street map. We resumed the same expedition after the fix, walked north, turned the temple wheel and reloaded. The water stayed down. We crossed the temple, cleared the crabs and returned to the harbor after the second depth.
+
+Separate checkpoints let us test both encounters before Cardan. With the starter weapon and base defense the Abyssal damage calculation gave one point per hit dealt and two taken. The upgraded blade and an extra defense point gave three dealt and one taken. A separate simulation ran the compiled combat cycle with successful stuns and sword strikes alone. Even with four hits per opening, the starting blade needed eleven grenades against 42 HP. The first pouch holds ten. With the upgraded blade the same test took four grenades, or seven at two hits per opening.
+
+We triggered the marked arm drop and attempted two pickups. The save contained one sword. We also used an assisted finishing blow to verify the blade upgrade and the reward receipt. A full unassisted Abyssal victory remains a playtest goal.
+
+On an Android 15 ARM64 emulator we installed the private 1.0.53 package, checked the installed file against the export and started a fresh Guest game. The first launch showed a black screen for about 30 seconds before the prologue. We picked up the first weapon in the cave.
+
+Using separate coastal saves, we entered both Rift modes before Cardan, walked to Coral Hall and resumed a normal expedition at the same position with all nine grenades. Prepared depth-two checkpoints let us enter each boss fight. An earlier build kept showing nine grenades after we spent two. In this build the display changed from nine to eight to seven before taking damage. Seven remained after revival in the city. We still need a physical phone test and an uninterrupted playthrough from the cave.

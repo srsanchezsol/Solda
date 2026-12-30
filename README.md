@@ -53,6 +53,8 @@ One new Guest save went from the shipwreck to Panda Garden in Unity. After a def
 
 The city also has a route through Mirador to a sunflower-lined stairway. [See what happened when we abandoned a chase, returned and won it](docs/gameplay/README.md#kingdom-paths-and-the-ranch-chase).
 
+Once the coastal spring is restored, the harbor opens a route back to Octavian. [Explore the Rift playtest](docs/gameplay/README.md#the-rift-at-seeker-harbor).
+
 [Inspect the playtest records](docs/gameplay/evidence.txt) · [Compare the encounters](docs/gameplay/README.md#reading-a-boss-attack)
 
 ## Solana Mobile
@@ -65,4 +67,4 @@ Players can start as a guest or connect an Android wallet. The development adapt
 
 **Development footage** · Opening V3 and the expanded coast run in a later working project that starts in `Assets/solda backup.unity`. The images above document that work. Checking out the public baseline will reproduce the earlier project.
 
-**Android builds** · [21 distinct package fingerprints](docs/development-history/android.csv) document the archive. No current APK is distributed here. See the [release checklist](ROADMAP.md) and [changelog](CHANGELOG.md).
+**Android builds** · [22 distinct package fingerprints](docs/development-history/android.csv) document the archive. No current APK is distributed here. See the [release checklist](ROADMAP.md) and [changelog](CHANGELOG.md).
