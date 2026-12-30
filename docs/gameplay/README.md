@@ -355,3 +355,17 @@ For the rematch check we moved the previous nest dates back one day in an isolat
 We delivered all three invitations, collected the pass from the paving beside the flowerpot and entered the Balloonsville arena. A second check confirmed that the pass stayed hidden until the clue. At 2:1, the Guest exit and Pause buttons left the boss instructions and health bar clear. This check stopped during the first phase.
 
 The fight-to-garden run began at a checkpoint. A fresh adventure in one sitting, wallet profiles and physical Android controls remain to be tested.
+
+## The Kingdom album
+
+The collector now turns through eight hand-drawn views on the walk to Panda Garden. The gallery and Blue Bird Plaza use illustrated papers with separate controls to turn a page or pin a note. In Astral, **Archive** opens the reading room. **Album** shows the paintings earned in that adventure. The Archive keeps the fictional story, historical material and source links on separate tabs.
+
+### What survived a restart
+
+We ran the production scene in Unity 6000.3.9f1 with Android selected. Opening V3 loaded isolated Guest saves. The checks used automated inputs and positioned Seeker near some encounters between segments.
+
+- **Combat and rewards.** We defeated Normal Balloonsville with the wooden sword using movement and attack inputs. After picking up one of four rewards, we restarted and returned to the chest. Only the three remaining rewards appeared. Collecting them left one recorded win. We then accepted the invitation, crossed the red bridge and walked back to the stand.
+- **Training.** A separate save had the scroll and zero successful rolls. Three successful dodges unlocked Dodge Roll independently of the invitation.
+- **Gallery and plaza.** An existing Guest save had already earned all three gallery restorations. We played the conversations, interrupted the final reading after two notes and confirmed the story was still unfinished on reload. Completing it made the noticeboard readable. We opened all six Archive entries and cycled through the ten paintings.
+
+The runs cover separate checkpoints. A continuous fresh adventure, on-device touch controls and wallet profiles still need testing. This update ships documentation only.

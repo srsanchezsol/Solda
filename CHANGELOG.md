@@ -1,5 +1,10 @@
 # SOLDA changelog
 
+## The Kingdom album · December 29, 2026
+
+- The Album collects ten paintings as the adventure progresses. Players can open the Archive from Astral, inspect papers in the gallery and return to Blue Bird Plaza to read the noticeboard.
+- We checked a Normal Balloonsville victory, reopened a partly collected chest and completed the collector’s walk. [Guest playtest and limits](docs/gameplay/README.md#the-kingdom-album)
+
 ## From Octavian to Panda Garden · December 29, 2026
 
 - Astral shows Dodge Roll under Skills after training. Mango uses the same poses as the travelling companion. The quest tracker is easier to read on bright paving.
