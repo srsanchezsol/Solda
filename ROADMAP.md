@@ -3,7 +3,7 @@
 | Milestone | Evidence | Next check |
 | --- | --- | --- |
 | Android opening | [Kingdom 1.0.51](docs/gameplay/README.md#kingdom-on-android) and [V3 captures](README.md) | Repeat a cold start on a physical Seeker |
-| Coastal progression | [Tidegate to sword school](docs/gameplay/README.md#the-walk-from-tidegate-to-sword-school) | Repeat the full Guest route on device without editor pauses and check the optional sword |
+| Coastal progression | [One Guest save from the opening to Panda Garden](docs/gameplay/README.md#one-save-from-shipwreck-to-panda-garden) | Repeat on a physical phone, check the optional sword and inspect counterattacks while taking damage |
 | City exploration | [Market and plaza playtests](docs/gameplay/README.md#blue-bird-plaza-and-fox-post) | Check dialogue layout, daily rotation and profile changes on device |
 | Gallery and garden | [Seeker Eden playtest](docs/gameplay/README.md#seeker-eden) | Verify the fourth and fifth victories when their encounters are playable |
 | Sword school and spiral oaks | [Guest playtest](docs/gameplay/README.md#one-peace-and-the-spiral-oaks) | Check combat, touch input and memory use on a physical Android device. |
