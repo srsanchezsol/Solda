@@ -29,7 +29,9 @@ Seeker wakes in a shipwreck grotto. On the beach, a stranded companion needs hel
 
 [Explore Magic Paradise and revisit the story in the Archive →](docs/gameplay/README.md#after-six)
 
-[Walk to the palace and find Mango on Blossom Bridge →](docs/gameplay/README.md#royal-gardens-and-blossom-bridge)
+[Walk from Seeker Harbor to the castle and temple →](docs/gameplay/README.md#the-two-royal-courts)
+
+[Find Mango on Blossom Bridge →](docs/gameplay/README.md#royal-gardens-and-blossom-bridge)
 
 [Open Astral and meet the neighbors in Blue Bird Plaza →](docs/gameplay/README.md#astral-inventory-and-city-errands)
 
