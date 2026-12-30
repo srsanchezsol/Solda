@@ -1,5 +1,10 @@
 # SOLDA changelog
 
+## The two royal courts · December 29, 2026
+
+- Updated Seeker Harbor, the shopfronts on Market Avenue and the mosaic and balconies in Blue Bird Plaza. The harbor camera now keeps the edges of the pier in frame on arrival.
+- Connected the Sol Tree to the castle and temple by a footbridge. A new garden walk keeps the path to Panda Garden clear. [Guest walk and shop checks](docs/gameplay/README.md#the-two-royal-courts)
+
 ## Tidegate retries · December 29, 2026
 
 - A defeat against normal Octavian before the first city visit now returns Seeker to Tidegate with two hearts. The destination survives closing the game on the defeat screen.

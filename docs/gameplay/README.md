@@ -272,3 +272,20 @@ We reopened that save at the harbor, checked the Moonbag icon in Astral and appl
 In a separate older Guest save, the spring had been restored but the journal still sent Seeker back to Two Rivers. The completed list now reflects the recorded victory. A Window Seat and A Smith on Holiday use portraits of Penny and Brom. Opening the map from either the Tidegate or Octavian entry highlights the shrine entrance. Returning restores the selected quest.
 
 This completed a Guest journey started from a new save across multiple Editor sessions. It included pauses, failed attempts and reloads. Touch controls, uninterrupted play and frame pacing still need a physical Android run.
+
+## The two royal courts
+
+From the pier, cross the canal and head up Market Avenue. Pass the Blue Bird podium on the left. The flower beds mark the walk north to the Sol Tree. Turn west at the roots and cross the footbridge to the fountain. The castle is up the central stairs. For the temple, walk down the east side of the fountain and follow the southern railing west. The rocks on the west side block a direct approach.
+
+We used the production scene in Unity 6000.3.9f1 with Android selected. The Editor session started through the opening menu with a copy of a Guest save that had reached the harbor. Automated joystick input took Seeker to the two courts and back past the opposite side of the podium.
+
+| Check | Result in the Editor |
+| --- | --- |
+| Wait on the pier, then walk | At 2160 × 1080, the arrival view stayed at an orthographic size of 16.72 with no black side strips. Walking brought it to 9.72. |
+| Talk to the visitor and both guards | Each had a separate prompt and portrait. The castle and temple doors stopped Seeker without offering a transition. |
+| Check the daily speakers | All six fit in the shot with Seeker. The Moon Show guest collider was active only on Quicks’ turn. |
+| Check the six shop contacts | Both tailors responded separately. Buying bread at the general store reduced the balance from 16 shards to 11. |
+
+The speaker and shop checks used separate setups to select each day and position the player at each counter. We tested one purchase. The initial shop layout and the two courts were reapplied to check for duplicates, then the scene was reopened. All 115 city art bindings and ten garden destinations passed the Editor checks.
+
+The existing courtyard floor has the expected dimensions and crop, but its file hash differs from the art manifest. We kept that floor. The supplied source check still flags it. A physical Android playthrough remains pending.
