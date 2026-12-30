@@ -1,5 +1,11 @@
 # SOLDA changelog
 
+## One Peace and the spiral oaks · December 30, 2026
+
+- Seeker can learn to roll and earn a first steel blade before facing a Normal Rug Seller. The cave gift keeps its own place in the inventory.
+- The first oak a player restores becomes home for that adventure. Timing and precision both matter in the optional arena.
+- [Guest playtest notes](docs/gameplay/README.md#one-peace-and-the-spiral-oaks) cover a missed cut, a lost fight and a trip back to Sensei.
+
 ## Stillwater Step and the gallery · December 30, 2026
 
 - Ben returns to the plaza to sign his correction. The original guide remains on the board. The guest ledger checks the outcome of the earlier chase before the next exhibition.

@@ -395,3 +395,18 @@ The current campaign records three distinct Normal Rug Seller victories. We supp
 We interrupted the drawing after two strokes and resumed at the third. We also stopped Play after pouring the right cup. On restart it remained full. Pouring the left cup completed the pair. A second tea visit left one copy of each reward. Astral opened all 21 Album entries in that test save. Removing the cloak revealed the tunic underneath.
 
 Android player scripts compiled. A continuous new adventure, physical Android touch controls and wallet profiles remain untested in this pass.
+
+## One Peace and the spiral oaks
+
+Solana Sensei gives Seeker a steel blade after three clean rolls. Try a swing as the falling leaf crosses the ring. Switch back to the gift from the cave to follow the spiral oaks. The first one you restore becomes home, so take a look around before you choose.
+
+### What the Guest playtest showed
+
+We used automated inputs in the production Unity scene with Android as the build target. For the city checks we loaded separate Guest saves and positioned Seeker at selected landmarks. These checks cover individual encounters and walks. A continuous run on a phone is still ahead.
+
+- **Early training.** A save with no Normal wins and no scroll earned Dodge Roll. A mistimed swing left the counter at zero. Three clean cuts earned the next blade.
+- **The oaks.** Two adventures began restoring trees in different districts. Returning to the first adventure preserved its home and the result of its optional challenge.
+- **Arena.** A loss left all seven oaks intact. The retry started at full arena health and finished in 16.90 seconds without damage.
+- **Companions.** After three successful throws we tested staying home and traveling together. The pair walked through Blue Bird Plaza to visit Sensei.
+
+The campaign currently has three distinct Normal Rug Sellers. We used a separate simulated record with the drawing completed to test the last two school ranks. The four- and five-victory requirements still apply.

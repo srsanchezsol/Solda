@@ -6,6 +6,7 @@
 | Coastal progression | [Guest playtests](docs/gameplay/README.md) | Repeat the full Guest route on device without editor pauses and check the optional sword |
 | City exploration | [Market and plaza playtests](docs/gameplay/README.md#blue-bird-plaza-and-fox-post) | Check dialogue layout, daily rotation and profile changes on device |
 | Gallery and garden | [Seeker Eden playtest](docs/gameplay/README.md#seeker-eden) | Verify the fourth and fifth victories when their encounters are playable |
+| Sword school and spiral oaks | [Guest playtest](docs/gameplay/README.md#one-peace-and-the-spiral-oaks) | Check combat, touch input and memory use on a physical Android device. |
 | Panda Garden | [Stillwater Step and the gallery](docs/gameplay/README.md#stillwater-step-and-the-gallery) | Connect the fourth and fifth distinct Normal victory records. Check two-finger rolling, tracing and pouring on a phone. |
 | Astral inventory and city errands | [Guest inventory and reward checks](docs/gameplay/README.md#astral-inventory-and-city-errands) | Test touch targets and the return to gameplay on a physical Android device. |
 | Royal Gardens and Blossom Bridge | [Companion checks](docs/gameplay/README.md#royal-gardens-and-blossom-bridge) and [the two royal courts](docs/gameplay/README.md#the-two-royal-courts) | Confirm the courtyard floor artwork and check framing and dialogue on a phone. |
