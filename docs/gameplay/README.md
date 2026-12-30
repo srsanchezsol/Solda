@@ -289,3 +289,17 @@ We used the production scene in Unity 6000.3.9f1 with Android selected. The Edit
 The speaker and shop checks used separate setups to select each day and position the player at each counter. We tested one purchase. The initial shop layout and the two courts were reapplied to check for duplicates, then the scene was reopened. All 115 city art bindings and ten garden destinations passed the Editor checks.
 
 The existing courtyard floor has the expected dimensions and crop, but its file hash differs from the art manifest. We kept that floor. The supplied source check still flags it. A physical Android playthrough remains pending.
+
+## The residential district
+
+From the blue bird, walk east onto Blossom Bridge and take the north turn. The directory stands between the registry and the gate. Choose **Find**, enter **Lantern** and select **Lantern Cottage** for directions. All four houses are closed. The street and public directory are available to guests. Private visits still require a housing service that can confirm the destination and the visitor’s access.
+
+We started from the opening in Unity 6000.3.9f1 at 2160 × 1080, using a copy of a Guest save that had reached Seeker Harbor. We saved and reopened the production scene and checked it again after a second installation.
+
+| Route | What we checked in Play Mode |
+| --- | --- |
+| West from Blue Bird Plaza | Seeker crossed the street in both directions with held input and short taps, with and without Mango. Lina responded in the plaza and at her studio. Magic Paradise returned Seeker to the street. |
+| North from the plaza | The path reached the Sol Tree, both guards, the visitor and the two sealed gates. Seeker returned to the blue bird by the stairs. |
+| North from Blossom Bridge | Seeker reached the four house fronts, used the directory, checked the registry and gate, and walked back to the plaza. The gate stayed closed for a guest without a registered home. |
+
+In a separate check, we set the garden invitation and gallery restoration flags on an isolated save. After a restart, the garden welcome did not repeat. A second gallery visit left exactly one cap in the inventory. Earning those unlocks through the full quest chain and testing touch controls on a physical Android device remain open.

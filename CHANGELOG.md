@@ -1,5 +1,10 @@
 # SOLDA changelog
 
+## Artists’ Lane and the residential district · December 29, 2026
+
+- Walk west from Blue Bird Plaza to the swallow mosaic or follow Blossom Bridge north to four houses and the public address directory. [Guest route and access checks](docs/gameplay/README.md#the-residential-district)
+- The Sol Tree now meets the plaza directly. The higher court keeps the trail to Panda Garden clear. Seeker can talk to Lina at her studio from the path.
+
 ## The two royal courts · December 29, 2026
 
 - Updated Seeker Harbor, the shopfronts on Market Avenue and the mosaic and balconies in Blue Bird Plaza. The harbor camera now keeps the edges of the pier in frame on arrival.

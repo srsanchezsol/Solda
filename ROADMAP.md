@@ -7,7 +7,8 @@
 | City exploration | [Market and plaza playtests](docs/gameplay/README.md#blue-bird-plaza-and-fox-post) | Check dialogue layout, daily rotation and profile changes on device |
 | Gallery and garden | [Seeker Eden playtest](docs/gameplay/README.md#seeker-eden) | Verify the fourth and fifth victories when their encounters are playable |
 | Astral inventory and city errands | [Guest inventory and reward checks](docs/gameplay/README.md#astral-inventory-and-city-errands) | Test touch targets and the return to gameplay on a physical Android device. |
-| Royal Gardens and Blossom Bridge | [Companion checks](docs/gameplay/README.md#royal-gardens-and-blossom-bridge) and [the two royal courts](docs/gameplay/README.md#the-two-royal-courts) | Confirm the courtyard floor artwork and check framing and dialogue on a phone. Home visits depend on housing support. |
+| Royal Gardens and Blossom Bridge | [Companion checks](docs/gameplay/README.md#royal-gardens-and-blossom-bridge) and [the two royal courts](docs/gameplay/README.md#the-two-royal-courts) | Confirm the courtyard floor artwork and check framing and dialogue on a phone. |
+| Residential district | [Public directory and bridge crossing](docs/gameplay/README.md#the-residential-district) | Test search with the phone keyboard. Private visits require a service that checks ownership and permissions. |
 | After Six | [Guest save and replay checks](docs/gameplay/README.md#after-six) | Repeat the doorways, cabinet taps and Archive controls on a physical phone |
 | Solana Mobile | [Devnet adapter](docs/architecture/README.md) | Verify approval, rejection, timeout and reconnect on device |
 | Build history | [Android manifest catalog](docs/development-history/README.md) | Pair the next signed package with its exact source revision |
