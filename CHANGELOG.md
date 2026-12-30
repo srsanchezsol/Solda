@@ -1,5 +1,10 @@
 # SOLDA changelog
 
+## From Octavian to Panda Garden · December 29, 2026
+
+- Astral shows Dodge Roll under Skills after training. Mango uses the same poses as the travelling companion. The quest tracker is easier to read on bright paving.
+- Daily starfish rematches can drop a spare Tide Core for the carnival trade. The core stays where it fell until Seeker collects it. [Guest playtest and save checks](docs/gameplay/README.md#from-octavian-to-panda-garden)
+
 ## Two visits to Panda Garden · December 29, 2026
 
 - The first Normal Octavian chest now awards the Ancient Bamboo Scroll. Solana Sensei teaches Dodge Roll after three successful dodges.
