@@ -29,7 +29,7 @@ Seeker wakes in a shipwreck grotto. On the beach, a stranded companion needs hel
 
 [Learn Dodge Roll and walk with Sr Sanchez →](docs/gameplay/README.md#two-visits-to-panda-garden)
 
-[Explore Magic Paradise and revisit the story in the Archive →](docs/gameplay/README.md#after-six)
+[Explore Magic Paradise](docs/gameplay/README.md#after-six) · [Open the Kingdom album →](docs/gameplay/README.md#the-kingdom-album)
 
 [Find the painters and the residential district →](docs/gameplay/README.md#the-residential-district)
 
