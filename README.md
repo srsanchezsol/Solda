@@ -27,6 +27,8 @@ Seeker wakes in a shipwreck grotto. On the beach, a stranded companion needs hel
 
 [Visit the gallery and cross the red bridge in Panda Garden →](docs/gameplay/README.md#seeker-eden)
 
+[Learn Dodge Roll and walk with Sr Sanchez →](docs/gameplay/README.md#two-visits-to-panda-garden)
+
 [Explore Magic Paradise and revisit the story in the Archive →](docs/gameplay/README.md#after-six)
 
 [Find the painters and the residential district →](docs/gameplay/README.md#the-residential-district)

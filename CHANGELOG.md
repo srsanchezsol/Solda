@@ -1,5 +1,10 @@
 # SOLDA changelog
 
+## Two visits to Panda Garden · December 29, 2026
+
+- The first Normal Octavian chest now awards the Ancient Bamboo Scroll. Solana Sensei teaches Dodge Roll after three successful dodges.
+- Sr Sanchez can invite Seeker to the garden after one distinct Normal Rug Seller win. The walk unlocks a painting in the Archive. [Guest checks for both visits](docs/gameplay/README.md#two-visits-to-panda-garden)
+
 ## Walking from Coral Pass to Tidegate · December 29, 2026
 
 - Approaching the hammock or leaving Pearl Beach keeps nearby enemies in view. Crossing a boundary no longer resets a living crab's position or health.
