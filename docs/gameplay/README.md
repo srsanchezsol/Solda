@@ -369,3 +369,29 @@ We ran the production scene in Unity 6000.3.9f1 with Android selected. Opening V
 - **Gallery and plaza.** An existing Guest save had already earned all three gallery restorations. We played the conversations, interrupted the final reading after two notes and confirmed the story was still unfinished on reload. Completing it made the noticeboard readable. We opened all six Archive entries and cycled through the ten paintings.
 
 The runs cover separate checkpoints. A continuous fresh adventure, on-device touch controls and wallet profiles still need testing. This update ships documentation only.
+
+## Stillwater Step and the gallery
+
+Ben’s original guide stays on the board beside his signed correction. In the gallery, Seeker can invite three people back for another show. The first spot goes to the one who chased him.
+
+In Panda Garden, follow the leaf to the koi and try the training post. Each swing gives you one attempt. A miss leaves your earlier success intact. Two successful steps finish the lesson. Dodge Roll keeps its own control.
+
+### What we checked in Unity
+
+We reopened the production scene in Unity 6000.3.9f1 with Android selected. Opening V3 loaded separate Guest saves. Automation positioned Seeker at the interaction points and used the game’s dialogue, combat and inventory controls.
+
+| Check | Result |
+| --- | --- |
+| Blue Bird Plaza | We advanced through Ben’s workshop ledger, receipt, departure and speech, then read the signed notice on the board. |
+| Gallery | With no completed chase the ledger stayed blank. With a completed chase the pursuer came first. We lifted the painting and opened the new Album entry. |
+| Practice | One Normal seller left the lesson locked. The drill accepted two steps on different swings. Repeating an input on the same swing produced no extra success. |
+| Skill | A sidestep kept Seeker facing north. Magic fell from 20 to 15. A second immediate attempt failed and left 15. |
+| Jade Reed | At three wins we resumed the pocket interaction, rolled across the bridge and equipped the tunic. Sensei required another distinct Normal win for the next visit. |
+
+### Later visits under test
+
+The current campaign records three distinct Normal Rug Seller victories. We supplied two more records in isolated test saves to exercise the later visits. These tests do not establish a route to those rewards in a fresh campaign.
+
+We interrupted the drawing after two strokes and resumed at the third. We also stopped Play after pouring the right cup. On restart it remained full. Pouring the left cup completed the pair. A second tea visit left one copy of each reward. Astral opened all 21 Album entries in that test save. Removing the cloak revealed the tunic underneath.
+
+Android player scripts compiled. A continuous new adventure, physical Android touch controls and wallet profiles remain untested in this pass.
