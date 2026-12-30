@@ -334,4 +334,24 @@ We reopened the production scene in Unity 6.3 LTS with the Android target and st
 | Returning player | A prior shield receipt restored one scroll. Loading the same adventure again kept the count at one. A different equipped skill stayed in place. |
 | Walk and replay | We walked to the bridge before learning the roll. In a separate adventure with the roll unlocked, we deferred the invitation, accepted it later and restarted at the painting. Both characters walked back to the stand. Opening the picture from the Archive left the save revision unchanged. |
 
-The chest check began with a prepared victory. The editor checks covered the coast and city in separate sessions. A continuous run from the fight to the garden, wallet profiles and a physical Android playtest remain outstanding.
+The original chest check began with a prepared victory. The next playtest covered the fight and the journey to the garden together.
+
+## From Octavian to Panda Garden
+
+We started the production scene in Unity 6.3 LTS with Android selected and resumed a Guest adventure at Tidegate. The playtest used automated movement, combat and dialogue inputs. Seeker lost once, tried again and beat Normal Octavian with one heart left. In the same session, Seeker opened the chest, sailed to the harbor, ran city errands and learned Dodge Roll at Panda Garden with zero Rug Seller victories.
+
+### What changed for the player
+
+- The scroll appears in Key Items. After three successful practice rolls, Astral lists Dodge Roll under Skills → Techniques. The roll spends no magic and leaves the equipped skill alone.
+- The journal keeps the local destination when the world map points to a larger region. The tracker has a dark background. Mango’s inventory portrait uses the travelling companion’s blink frames.
+- The apothecary displays prices in shards. In a follow-up check, cancelling kept the ingredient. Trading spent one tentacle. After Seeker drank the potion, two quick refill presses spent 16 shards once.
+
+### A spare Tide Core
+
+The three coastal cores pay for the backpack and two altars. A starfish rematch could previously succeed on its reward roll and leave nothing to collect. The game now saves a successful drop with the daily victory and credits it on pickup.
+
+For the rematch check we moved the previous nest dates back one day in an isolated Guest copy. We fought at Crown Pool, reopened the save before pickup and found one core on the ground and zero in the bag. Collecting it raised the balance to one. In separate interaction checks we positioned Seeker near the city residents. Cancelling the offer kept the core. Accepting it consumed one and the cart issued three invitations.
+
+We delivered all three invitations, collected the pass from the paving beside the flowerpot and entered the Balloonsville arena. A second check confirmed that the pass stayed hidden until the clue. At 2:1, the Guest exit and Pause buttons left the boss instructions and health bar clear. This check stopped during the first phase.
+
+The fight-to-garden run began at a checkpoint. A fresh adventure in one sitting, wallet profiles and physical Android controls remain to be tested.
