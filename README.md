@@ -51,6 +51,8 @@ The starfish warn before they attack. Later, Veyr forces a choice between stayin
 
 One new Guest save went from the shipwreck to Panda Garden in Unity. After a defeat and a restart, Seeker still knew how to roll. [Follow the playtest](docs/gameplay/README.md#one-save-from-shipwreck-to-panda-garden).
 
+The city also has a route through Mirador to a sunflower-lined stairway. [See what happened when we abandoned a chase, returned and won it](docs/gameplay/README.md#kingdom-paths-and-the-ranch-chase).
+
 [Inspect the playtest records](docs/gameplay/evidence.txt) · [Compare the encounters](docs/gameplay/README.md#reading-a-boss-attack)
 
 ## Solana Mobile
