@@ -487,3 +487,13 @@ We triggered the marked arm drop and attempted two pickups. The save contained o
 On an Android 15 ARM64 emulator we installed the private 1.0.53 package, checked the installed file against the export and started a fresh Guest game. The first launch showed a black screen for about 30 seconds before the prologue. We picked up the first weapon in the cave.
 
 Using separate coastal saves, we entered both Rift modes before Cardan, walked to Coral Hall and resumed a normal expedition at the same position with all nine grenades. Prepared depth-two checkpoints let us enter each boss fight. An earlier build kept showing nine grenades after we spent two. In this build the display changed from nine to eight to seven before taking damage. Seven remained after revival in the city. We still need a physical phone test and an uninterrupted playthrough from the cave.
+
+## Returning to Blue Bird Plaza
+
+The east path out of Blue Bird Plaza used to open a separate map. We removed the old town and the detached plaza, then moved residents and quest interactions onto the connected streets. The Elder now shares a bench in Market Avenue, leaving Nell free to introduce the BONK errand under the orange tree.
+
+In Unity 6000.3.9f1 we saved and reopened the production scene, started in Guest mode and walked across the former boundary twice. We also tested a defeat after the first city visit. Seeker returned to the main square with one heart and the shard count dropped from 14 to 13.
+
+A separate checkpoint placed us at the next clue in the Backstage Pass quest. We spoke to security and the protester outside Magic Paradise. We picked up the pass and reloaded the save. One pass remained in the inventory and the street pickup stayed gone.
+
+We installed the signed Android 1.0.54 QA build on a clean Android 15 ARM64 emulator. We checked the archive, signature and alignment and compared the installed APK with the export by SHA-256. We then loaded a copy of a Guest save from 1.0.53 in the retired plaza. The game saved the new location in Blue Bird Plaza with the same inventory, equipment, balance and quest flags. We also moved east with the on-screen stick from a prepared position at the former gate. The saved location advanced across the boundary within the same area. A physical phone update and a complete playthrough from a new save remain open.

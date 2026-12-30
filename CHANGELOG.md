@@ -1,5 +1,11 @@
 # SOLDA changelog
 
+## One city for returning players · December 30, 2026
+
+- Retired the prototype town and detached plaza. Players now walk through the east side of Blue Bird Plaza. After the first city visit, defeat brings Seeker back to the square.
+- Moved returning characters and quest prompts onto the connected streets. The harbor keeps its boats and the Rift.
+- [Android 1.0.54 playtest](docs/gameplay/README.md#returning-to-blue-bird-plaza) covers an older Guest checkpoint, the one-heart return and the Backstage Pass.
+
 ## The Rift at Seeker Harbor · December 30, 2026
 
 - Restoring the coastal spring unlocks normal and corrupted expeditions at the harbor. The cleared shrine stays peaceful. Each rematch takes place inside the Rift.

@@ -37,6 +37,8 @@ Seeker wakes in a shipwreck grotto. On the beach, a stranded companion needs hel
 
 [Find the painters and the residential district →](docs/gameplay/README.md#the-residential-district)
 
+[See how older saves return to Blue Bird Plaza →](docs/gameplay/README.md#returning-to-blue-bird-plaza)
+
 [Walk from Seeker Harbor to the castle and temple →](docs/gameplay/README.md#the-two-royal-courts)
 
 [Find Mango on Blossom Bridge →](docs/gameplay/README.md#royal-gardens-and-blossom-bridge)
@@ -67,4 +69,4 @@ Players can start as a guest or connect an Android wallet. The development adapt
 
 **Development footage** · Opening V3 and the expanded coast run in a later working project that starts in `Assets/solda backup.unity`. The images above document that work. Checking out the public baseline will reproduce the earlier project.
 
-**Android builds** · [22 distinct package fingerprints](docs/development-history/android.csv) document the archive. No current APK is distributed here. See the [release checklist](ROADMAP.md) and [changelog](CHANGELOG.md).
+**Android builds** · [23 distinct package fingerprints](docs/development-history/android.csv) document the archive. No current APK is distributed here. See the [release checklist](ROADMAP.md) and [changelog](CHANGELOG.md).
