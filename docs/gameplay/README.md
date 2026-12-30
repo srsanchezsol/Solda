@@ -430,3 +430,27 @@ On an Android 15 ARM64 emulator we installed Kingdom 1.0.51 (code 10) from scrat
 We used touch commands to start a new Guest game, collect the sword, talk to Toly twice and break two pots. One dropped a heart. Seeker defeated both crabs on the beach. We chose the banana reply, finished the conversation and closed the process. On the next cold start, Guest resumed on the beach with Mango and the sword. The rescue stayed complete. Back in the grotto, Toly was gone.
 
 The emulator ran without sound. Audio, performance on a physical Seeker and the full trip to the city on a single save still need a device test.
+
+## One save from shipwreck to Panda Garden
+
+**December 30, 2026 · Unity 6000.3.9f1 · production scene · Android target**
+
+We began with an empty local Guest profile. The editor driver chose Guest in Opening V3, used movement and action inputs, and advanced conversations. We paused between sections and resumed from disk after a defeat. The run used one save across sessions.
+
+| Stop | Observation |
+| --- | --- |
+| Wrecklight | Seeker took the sword, fought two crabs, rescued Mango and traded the first core for a backpack. Brom supplied ten bombs. |
+| The two altars | Three blasts opened Crown Pool. We solved both puzzles and saw the restored channel run toward the sea. |
+| Tidegate | The exit after Veyr returned to the current coast. Losing to Octavian put Seeker back at the gate with two hearts. We won the normal encounter on a later attempt. |
+| The ferry | We took the scroll, purified the spring and reached Captain Oren on foot. |
+| Panda Garden | Three clean rolls unlocked the dodge. We triggered lethal damage for the city recovery check. The balance went from 15 to 14 and Seeker returned to the plaza with one heart. Reopening Guest restored that balance, the scroll, the dodge and its completed quest. |
+
+On the first run, Mango's farewell interrupted a straight walk partway down the street. The first step now brings up the conversation at the dock. If Seeker waits, the arrival title has time to play. Once the conversation ended we walked straight into town on the same horizontal line. We also returned to the shrine on a checkpoint copy, recovered a missed Soul Crystal and verified that it unlocked 50 magic.
+
+## Counterattacking after a hit
+
+An incoming hit used to blink the player sprite off. In a crowded fight at Starfish Cove, the sword collider stayed active for two sampled frames with the blade hidden. We switched to a color flash, tied the contact window to the visible swing and cleared queued input when the inventory interrupts an attack.
+
+At 30 simulated frames per second we sent 52 quick presses per direction. Each direction produced eight visible cuts including four return swings. All 258 sampled frames with an active sword collider showed the blade. Opening and closing Astral during a buffered attack left Seeker idle. In a separate damage test, ten of the 40 active frames overlapped the flash. The blade remained visible throughout. A lethal hit can still interrupt a wind-up before it makes contact.
+
+The complete route and the focused replays used different revisions of the editor code. The harbor and combat changes came after Android build 1.0.51. A physical phone run and the optional marked-arm sword route remain open.

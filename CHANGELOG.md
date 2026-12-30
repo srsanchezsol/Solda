@@ -1,5 +1,10 @@
 # SOLDA changelog
 
+## A first trip to Panda Garden · December 30, 2026
+
+- One Guest save made it from the opening through both altars, normal Octavian and the ferry to Panda Garden. [Route and recovery checks](docs/gameplay/README.md#one-save-from-shipwreck-to-panda-garden)
+- The harbor farewell now starts at the pier when the player moves. Seeker flashes red after taking damage, keeping the sword visible during a counterattack. [Combat measurements](docs/gameplay/README.md#counterattacking-after-a-hit)
+
 ## From Tidegate to sword school · December 30, 2026
 
 - Kingdom 1.0.51 passed a clean install and [Mango rescue on an Android 15 ARM64 emulator](docs/gameplay/README.md#kingdom-on-android). The [Android catalog](docs/development-history/README.md) also identifies the earlier After Six build by its fingerprint.
