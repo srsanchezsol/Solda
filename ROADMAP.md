@@ -6,6 +6,7 @@
 | Coastal progression | [Guest playtests](docs/gameplay/README.md) | Repeat the full Guest route on device without editor pauses and check the optional sword |
 | City exploration | [Market and plaza playtests](docs/gameplay/README.md#blue-bird-plaza-and-fox-post) | Check dialogue layout, daily rotation and profile changes on device |
 | Gallery and garden | [Seeker Eden playtest](docs/gameplay/README.md#seeker-eden) | Verify the fourth and fifth victories when their encounters are playable |
+| Panda Garden | [Training and the collector’s walk](docs/gameplay/README.md#two-visits-to-panda-garden) | Check rolling while steering with a second finger, footstep audio and album controls on a phone. |
 | Astral inventory and city errands | [Guest inventory and reward checks](docs/gameplay/README.md#astral-inventory-and-city-errands) | Test touch targets and the return to gameplay on a physical Android device. |
 | Royal Gardens and Blossom Bridge | [Companion checks](docs/gameplay/README.md#royal-gardens-and-blossom-bridge) and [the two royal courts](docs/gameplay/README.md#the-two-royal-courts) | Confirm the courtyard floor artwork and check framing and dialogue on a phone. |
 | Residential district | [Public directory and bridge crossing](docs/gameplay/README.md#the-residential-district) | Test search with the phone keyboard. Private visits require a service that checks ownership and permissions. |

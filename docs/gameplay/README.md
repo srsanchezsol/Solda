@@ -317,3 +317,21 @@ We saved and reopened the production scene in Unity 6000.3.9f1 and launched thre
 | Windward Cliffs to Tidegate | The camera stayed within the painted ground at 16:9, 18:9 and 20:9. The settled view included the tree in all three projections. |
 
 The Android player scripts compiled. These were Editor checks with simulated camera aspects. A physical Android playtest remains open.
+
+## Two visits to Panda Garden
+
+Walk north between the shops on Artists’ Lane. The Ancient Bamboo Scroll opens the training route even before Seeker wins a Rug Seller match. Sr Sanchez offers a separate walk after the first Normal win. You can learn Dodge Roll before accepting his invitation, or leave the lesson for another day.
+
+### Guest playtest
+
+We reopened the production scene in Unity 6.3 LTS with the Android target and started Guest mode through Opening V3. We used isolated adventures with prepared encounter and inventory states.
+
+| Check | What happened |
+| --- | --- |
+| First Normal chest | Opening the chest twice produced one scroll. The heart and crystal remained available. Mango pointed Seeker toward Sensei. |
+| Return to practice | Missing a swing earned no progress. We saved after one successful roll, reopened the adventure and finished the remaining two. The fourth control stayed available after another restart. |
+| Rapid input | Eight rapid presses produced one roll of 114 design pixels and spent no magic. A wall stopped a second roll early, and taking damage interrupted another. |
+| Returning player | A prior shield receipt restored one scroll. Loading the same adventure again kept the count at one. A different equipped skill stayed in place. |
+| Walk and replay | We walked to the bridge before learning the roll. In a separate adventure with the roll unlocked, we deferred the invitation, accepted it later and restarted at the painting. Both characters walked back to the stand. Opening the picture from the Archive left the save revision unchanged. |
+
+The chest check began with a prepared victory. The editor checks covered the coast and city in separate sessions. A continuous run from the fight to the garden, wallet profiles and a physical Android playtest remain outstanding.
