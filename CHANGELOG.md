@@ -1,5 +1,11 @@
 # SOLDA changelog
 
+## Stillwater Step and the gallery · December 30, 2026
+
+- Ben returns to the plaza to sign his correction. The original guide remains on the board. The guest ledger checks the outcome of the earlier chase before the next exhibition.
+- In Panda Garden, two timed sidesteps earn a new skill. A return to the bridge puts the pocket of Seeker’s new tunic to the test.
+- [Guest checks and limits](docs/gameplay/README.md#stillwater-step-and-the-gallery) cover the lesson, the Album and the later visits we tested with simulated victory records.
+
 ## The Kingdom album · December 29, 2026
 
 - The Album collects ten paintings as the adventure progresses. Players can open the Archive from Astral, inspect papers in the gallery and return to Blue Bird Plaza to read the noticeboard.
