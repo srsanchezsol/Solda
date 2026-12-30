@@ -1,5 +1,10 @@
 # SOLDA changelog
 
+## From Tidegate to sword school · December 30, 2026
+
+- Kingdom 1.0.51 passed a clean install and [Mango rescue on an Android 15 ARM64 emulator](docs/gameplay/README.md#kingdom-on-android). The [Android catalog](docs/development-history/README.md) also identifies the earlier After Six build by its fingerprint.
+- We tested a Guest rescue after a defeat and carried a second Guest save from Tidegate through the first sword lesson. [What survived a reload](docs/gameplay/README.md#the-walk-from-tidegate-to-sword-school)
+
 ## One Peace and the spiral oaks · December 30, 2026
 
 - Seeker can learn to roll and earn a first steel blade before facing a Normal Rug Seller. The cave gift keeps its own place in the inventory.
