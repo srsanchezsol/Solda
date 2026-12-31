@@ -39,6 +39,8 @@ Seeker wakes in a shipwreck grotto. On the beach, a stranded companion needs hel
 
 [Watch for fireflies and follow the tide after dark →](docs/gameplay/README.md#evening-in-the-kingdom)
 
+[Walk east from Blossom Bridge to Moonlit Cemetery →](docs/gameplay/README.md#sakura-gardens-and-moonlit-cemetery)
+
 [See how older saves return to Blue Bird Plaza →](docs/gameplay/README.md#returning-to-blue-bird-plaza)
 
 [Walk from Seeker Harbor to the castle and temple →](docs/gameplay/README.md#the-two-royal-courts)

@@ -3,6 +3,7 @@
 | Milestone | Evidence | Next check |
 | --- | --- | --- |
 | Android opening | [City 1.0.54](docs/gameplay/README.md#returning-to-blue-bird-plaza) and [V3 captures](README.md) | Repeat a cold start on a physical Seeker |
+| Sakura Gardens and Moonlit Cemetery | [Two-way Guest walk in Unity](docs/gameplay/README.md#sakura-gardens-and-moonlit-cemetery) | Repeat both river crossings on a phone and finish the side quests from a new save. |
 | Daylight and local events | [Guest playtest in Unity](docs/gameplay/README.md#evening-in-the-kingdom) | Check a full cycle, frame time and nighttime combat on a physical Android device. |
 | City continuity | [Guest checkpoint migration](docs/gameplay/README.md#returning-to-blue-bird-plaza) | Update an existing installation on a phone and finish the city quests without prepared checkpoints. |
 | Rift expeditions | [Guest route and Android 1.0.53](docs/gameplay/README.md#the-rift-at-seeker-harbor) | Play the full encounter on a physical phone with two different loadouts and compare supplies spent. |
