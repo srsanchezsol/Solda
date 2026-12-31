@@ -509,3 +509,11 @@ One full cycle takes 30 minutes of active play with the default settings. Daily 
 We saved and reopened the production scene in Unity 6000.3.9f1 with Android selected. We entered through Opening V3 using isolated Guest checkpoints, advanced the clock to each phase and crossed the boundary back to dawn. Reloading a nighttime save restored its phase. The clock held steady during a conversation and while the inventory was open. Wrecklight Grotto and the indoor bazaar kept their own lighting.
 
 We observed the boat and its wake at the pier, birds and neighbors in the square, fireflies at Sakura Grove and glowing plankton off the coast. Turning on reduced motion stopped the swarm. The Android player scripts compiled. These checks ran in the Editor with prepared positions and a controlled clock. A continuous full cycle and device performance still need a phone test. The previous Android build predates this change.
+
+## Sakura Gardens and Moonlit Cemetery
+
+Three shallow steps lead from Blossom Bridge into Sakura Gardens. Take the red bridge or cross the river on stepping stones. The northern path leads to a pond. Follow the trail south to read the memorials in Moonlit Cemetery.
+
+On December 30, 2026, we opened the production scene in Unity 6000.3.9f1 with Android selected. In Guest mode, we started on an advanced save and drove the movement stick from the bridge through the lower crossing to the cemetery, then back to the bridge. All 44 sampled positions kept the same exploration zoom. We also walked the red bridge and the pond path separately.
+
+A fresh Guest game started in the cave. With isolated checkpoints, we checked that progress survived a reload, a unique reward stayed collected and taking damage cleared a combat streak. This run covered the Unity Editor. A full playthrough from the cave and testing on a physical Android device remain open.

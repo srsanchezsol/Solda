@@ -1,5 +1,11 @@
 # SOLDA changelog
 
+## Sakura Gardens and Moonlit Cemetery · December 30, 2026
+
+- Connected the east end of Blossom Bridge to the gardens, pond and cemetery. Both river crossings are open to walkers.
+- Added reactions for animals and visitors, individual memorials and a new discovery that persists across visits.
+- [Two-way Guest walk and save checks in Unity](docs/gameplay/README.md#sakura-gardens-and-moonlit-cemetery)
+
 ## Evening in the Kingdom · December 30, 2026
 
 - Added a 30-minute lighting cycle. The hour follows each adventure save and pauses while reading or using the inventory.
