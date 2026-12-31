@@ -1,5 +1,12 @@
 # SOLDA changelog
 
+## The eastern steps and the coastal channel · December 30, 2026
+
+- Connected the garden clearing to the eastern path. Seeker can walk the steps both ways with an equipped companion.
+- Kept the established fragment and heart animation for the clearing chest. Opening the chest and claiming the other reward work in either order.
+- Corrected the camera target in Octavian’s channel, moved the action button above Seeker and reconciled missing Cores on eligible coastal saves.
+- [Guest playtest notes and remaining device checks](docs/gameplay/README.md#the-eastern-steps-and-the-coastal-channel)
+
 ## Sakura Gardens and Moonlit Cemetery · December 30, 2026
 
 - Connected the east end of Blossom Bridge to the gardens, pond and cemetery. Both river crossings are open to walkers.

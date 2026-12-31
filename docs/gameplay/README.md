@@ -517,3 +517,18 @@ Three shallow steps lead from Blossom Bridge into Sakura Gardens. Take the red b
 On December 30, 2026, we opened the production scene in Unity 6000.3.9f1 with Android selected. In Guest mode, we started on an advanced save and drove the movement stick from the bridge through the lower crossing to the cemetery, then back to the bridge. All 44 sampled positions kept the same exploration zoom. We also walked the red bridge and the pond path separately.
 
 A fresh Guest game started in the cave. With isolated checkpoints, we checked that progress survived a reload, a unique reward stayed collected and taking damage cleared a combat streak. This run covered the Unity Editor. A full playthrough from the cave and testing on a physical Android device remain open.
+
+## The eastern steps and the coastal channel
+
+The eastern path now reaches the clearing on foot. The camera follows Seeker across the steps while the companion stays on the trail. The chest uses the same heart fragment as the coast. When a fourth piece increases maximum health, the pieces come together and the new heart flies to the life bar.
+
+In Octavian’s channel the camera was looking at an older room. It now follows the playable room as the water rises. Back outside, the camera settles when the player releases the stick. Nearby actions appear above Seeker. Core rewards and offerings share one name, and loading an eligible save accounts for victories, purchases, offerings and any uncollected rewards.
+
+### How we checked it
+
+- Started the production scene in Unity 6000.3.9f1 on macOS with isolated Guest saves. The runs used prepared progress and scripted controls to reach specific encounters.
+- Walked the steps in both directions. Checked 9,675 foot positions across the 43 open rows separately from the movement test.
+- Tried both reward orders, interrupted pickups and reloaded a saved visit. A fourth fragment took maximum health from nine to ten. A separate run held at twenty.
+- Checked the channel before and after flooding, exited on foot and stopped moving. Activated each altar from its on-screen action and completed both puzzles.
+
+These checks cover the private Unity project. A physical Android playtest is still pending. This documentation update contains no game build.
