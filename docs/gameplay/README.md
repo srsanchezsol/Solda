@@ -497,3 +497,15 @@ In Unity 6000.3.9f1 we saved and reopened the production scene, started in Guest
 A separate checkpoint placed us at the next clue in the Backstage Pass quest. We spoke to security and the protester outside Magic Paradise. We picked up the pass and reloaded the save. One pass remained in the inventory and the street pickup stayed gone.
 
 We installed the signed Android 1.0.54 QA build on a clean Android 15 ARM64 emulator. We checked the archive, signature and alignment and compared the installed APK with the export by SHA-256. We then loaded a copy of a Guest save from 1.0.53 in the retired plaza. The game saved the new location in Blue Bird Plaza with the same inventory, equipment, balance and quest flags. We also moved east with the on-screen stick from a prepared position at the former gate. The saved location advanced across the boundary within the same area. A physical phone update and a complete playthrough from a new save remain open.
+
+## Evening in the Kingdom
+
+Return to Blue Bird Plaza at dusk. The lanterns come on as daylight fades and the market windows turn gold. Follow the path east to Sakura Grove to see fireflies, or visit Wrecklight Beach for a pulse of light in the surf. In daylight, wait by the right edge of the main pier to see a small sailboat pull in.
+
+One full cycle takes 30 minutes of active play with the default settings. Daily rewards keep their separate schedule. Reduced motion suppresses the passing events while retaining the time of day.
+
+### Guest playtest
+
+We saved and reopened the production scene in Unity 6000.3.9f1 with Android selected. We entered through Opening V3 using isolated Guest checkpoints, advanced the clock to each phase and crossed the boundary back to dawn. Reloading a nighttime save restored its phase. The clock held steady during a conversation and while the inventory was open. Wrecklight Grotto and the indoor bazaar kept their own lighting.
+
+We observed the boat and its wake at the pier, birds and neighbors in the square, fireflies at Sakura Grove and glowing plankton off the coast. Turning on reduced motion stopped the swarm. The Android player scripts compiled. These checks ran in the Editor with prepared positions and a controlled clock. A continuous full cycle and device performance still need a phone test. The previous Android build predates this change.
