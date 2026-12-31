@@ -37,6 +37,8 @@ Seeker wakes in a shipwreck grotto. On the beach, a stranded companion needs hel
 
 [Find the painters and the residential district →](docs/gameplay/README.md#the-residential-district)
 
+[Watch for fireflies and follow the tide after dark →](docs/gameplay/README.md#evening-in-the-kingdom)
+
 [See how older saves return to Blue Bird Plaza →](docs/gameplay/README.md#returning-to-blue-bird-plaza)
 
 [Walk from Seeker Harbor to the castle and temple →](docs/gameplay/README.md#the-two-royal-courts)

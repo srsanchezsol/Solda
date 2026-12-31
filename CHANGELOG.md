@@ -1,5 +1,11 @@
 # SOLDA changelog
 
+## Evening in the Kingdom · December 30, 2026
+
+- Added a 30-minute lighting cycle. The hour follows each adventure save and pauses while reading or using the inventory.
+- Added local events along the coast and in town. A small sailboat visits the pier, birds cross the square, and fireflies gather at Sakura Grove after dark.
+- [Guest playtest and remaining device checks](docs/gameplay/README.md#evening-in-the-kingdom)
+
 ## One city for returning players · December 30, 2026
 
 - Retired the prototype town and detached plaza. Players now walk through the east side of Blue Bird Plaza. After the first city visit, defeat brings Seeker back to the square.
