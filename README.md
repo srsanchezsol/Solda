@@ -29,6 +29,8 @@ Seeker wakes in a shipwreck grotto. On the beach, a stranded companion needs hel
 
 [Learn Dodge Roll and walk with Sr Sanchez →](docs/gameplay/README.md#two-visits-to-panda-garden)
 
+[Walk through the capital with Mango →](docs/gameplay/README.md#a-walk-through-the-capital)
+
 [Follow the spiral oaks and try the sword school →](docs/gameplay/README.md#one-peace-and-the-spiral-oaks)
 
 [Try the Stillwater Step drill and meet the gallery guests →](docs/gameplay/README.md#stillwater-step-and-the-gallery)

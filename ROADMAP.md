@@ -2,6 +2,7 @@
 
 | Milestone | Evidence | Next check |
 | --- | --- | --- |
+| Capital walk | [Mango, the Mirador and the seven oaks](docs/gameplay/README.md#a-walk-through-the-capital) | Play the whole walk on an Android phone and check the bridge framing on a narrow display. |
 | Kraken at Starfish Cove | [Grenade timing and the Rift rematch](docs/gameplay/README.md#the-kraken-rematch) | Compare first attempts on Android with standard gear. Check the warnings and sword pickup on a narrow screen. |
 | Cardan and the Emerald Tree | [Guest playthrough and Rift checks](docs/gameplay/README.md#cardan-and-the-emerald-tree) | Repeat the route on a phone and check combat timing without assistance. |
 | Android opening | [City 1.0.54](docs/gameplay/README.md#returning-to-blue-bird-plaza) and [V3 captures](README.md) | Repeat a cold start on a physical Seeker |
