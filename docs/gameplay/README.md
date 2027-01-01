@@ -558,3 +558,19 @@ We reopened the production scene in Unity 6000.3.9f1 and ran Guest mode with iso
 | Recovery | Four checks covered missed strikes, expired contacts, cancellation and reentry. A pending reward survived a reload. Claiming it again left one receipt. The roll contained no items. |
 
 These checks used the private working game. A full unassisted run and a physical Android playtest remain open. The public Unity snapshot predates this encounter.
+
+## The Kraken rematch
+
+The first fight teaches the three mouth directions. In the normal Rift, cracks in the planks warn Seeker where the next arms will emerge. Only the crimson arm carries the Rusty Sword. Cutting it drops the blade on the deck. Picking it up saves it to the adventure, even if Seeker falls on the expedition.
+
+We reopened the production scene in Unity 6000.3.9f1 with Android selected and started Guest mode with isolated saves.
+
+| Check | Observed result |
+| --- | --- |
+| Campaign | The guardian had 12 health. Three openings with four hits each led to victory. Cutting the former reward arm yielded no sword. |
+| Grenade timing | Shots reached the west, east and forward mouths. Both side throws still worked with less than a fifth of a second left. An early throw and a shot from the wrong side spent no grenades. |
+| Normal Rift | The guardian had 16 health. An ordinary arm reappeared on another part of the deck after a warning. Its hit area stayed off during the warning. |
+| Collection | Five attacks through the mobile attack control released the sword with the test equipment. A second pickup attempt left one sword. After a defeat and a reload the sword was still in the collection and the marked arm was gone. |
+| Abyssal Rift | The fight reached its second phase. All four chain checks passed. |
+
+We supplied equipment and extra health, moved Seeker to test positions and selected the mouth directions. The grenades flew in real time. We accelerated the campaign victory cycles and skipped the transition cinematic in the Abyssal check. We did not finish the second phase. An unassisted playthrough and physical Android testing remain open. The public Unity snapshot predates these changes.

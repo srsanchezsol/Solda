@@ -1,5 +1,11 @@
 # SOLDA changelog
 
+## The Kraken rematch · January 1, 2027
+
+- Reduced campaign Kraken health from 16 to 12. The normal Rift keeps 16 health and moves the optional Rusty Sword to a distinct arm.
+- Grenades thrown from the correct side track the open mouth all the way from the deck rail. A throw made before the mouth closes can finish in flight.
+- In assisted Guest runs in the Unity 6000.3.9f1 Editor, the sword survived a defeat and reload. The [combat checks](docs/gameplay/README.md#the-kraken-rematch) still need a physical Android playthrough.
+
 ## Kraken at Starfish Cove · January 1, 2027
 
 - The white Kraken now guards the wreck of the Morning Star. Seeker still has to time a grenade and punish the opening with a sword.
