@@ -396,6 +396,25 @@ We interrupted the drawing after two strokes and resumed at the third. We also s
 
 Android player scripts compiled. A continuous new adventure, physical Android touch controls and wallet profiles remain untested in this pass.
 
+## The Morning Star deck
+
+The deck is wide enough to dodge. The opening is small enough to reach the Kraken. Follow its head as it turns, throw a grenade into the open mouth, then step to the rim and swing. The Kraken leans toward the side where the grenade came from.
+
+Watch the boards as well as the water. Each arm gets a sector of the ship, and it can disappear and emerge elsewhere with a fresh warning. The broken boards left behind are safe to cross.
+
+### Deck playtest
+
+We used isolated Guest profiles in the production scene in Unity 6000.3.9f1 on macOS with Android selected. The test supplied gear, progression and extra health. The directional checks positioned Seeker, selected the attack direction and used the mobile sword control.
+
+- Joystick input moved Seeker onto the reclaimed deck from the west, east and south. The inner boundary stopped each approach. The outer hull kept its original dimensions.
+- A sword swing connected at each of the three openings after a successful grenade. A swing from the opposite rim left the boss at 12 health.
+- The campaign and normal Rift each started with eight distinct breaches. The crimson arm moved twice. The game ignored repeat hits as it submerged. Three strikes with the mobile control freed the Rusty Sword. Two pickup attempts left one sword in the collection.
+- A separate campaign run used the joystick, three grenades and twelve sword hits to win in 29 seconds. The test steered Seeker automatically during combat.
+- A separate assisted Rift victory put three Tasty Tentacles from severed arms into the saved chest. The normal campaign dropped materials on the deck.
+- The new boss bar displayed a portrait and a readable title for each of the three Tide Stars, the campaign Kraken and both phases of the Abyssal Kraken. The campaign bar cleared after victory.
+
+A physical Android playthrough with starting health is still needed to judge difficulty and readability.
+
 ## A walk through the capital
 
 Follow Mango from the pier to the forge and apothecary. The walk takes you through the market and past Magic Paradise. At the Mirador, take the stairs through the sunflowers to Cock Ranch. Head east from Blue Bird Plaza to see what Mango remembers at the lookout.
@@ -575,6 +594,8 @@ We reopened the production scene in Unity 6000.3.9f1 and ran Guest mode with iso
 These checks used the private working game. A full unassisted run and a physical Android playtest remain open. The public Unity snapshot predates this encounter.
 
 ## The Kraken rematch
+
+These earlier results predate the [three-hit sword chase](#the-morning-star-deck).
 
 The first fight teaches the three mouth directions. In the normal Rift, cracks in the planks warn Seeker where the next arms will emerge. Only the crimson arm carries the Rusty Sword. Cutting it drops the blade on the deck. Picking it up saves it to the adventure, even if Seeker falls on the expedition.
 
