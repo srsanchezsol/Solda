@@ -1,5 +1,12 @@
 # SOLDA changelog
 
+## The Morning Star deck · January 1, 2027
+
+- The hull keeps its original size. A smaller opening gives Seeker more planks to cross and brings the stunned Kraken within sword reach.
+- Eight arms now surface through the deck. Watch for trembling wood and listen for the boards snapping. In the normal Rift, the crimson arm dives after each of the first two hits. A third hit frees the Rusty Sword.
+- Severing an ordinary arm can yield a Tasty Tentacle for the apothecary. The Rift holds these materials for the victory chest.
+- The closer camera, larger ink shots and a new boss health bar make the fight easier to follow. [Guest combat checks](docs/gameplay/README.md#the-morning-star-deck)
+
 ## A walk through the capital · January 1, 2027
 
 - Mango leads the way from Seeker Harbor to the shops and Cock Ranch. His first visit to the lookout now starts as he runs across the bridge.
