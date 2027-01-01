@@ -63,7 +63,7 @@ One new Guest save went from the shipwreck to Panda Garden in Unity. After a def
 
 The city also has a route through Mirador to a sunflower-lined stairway. [See what happened when we abandoned a chase, returned and won it](docs/gameplay/README.md#kingdom-paths-and-the-ranch-chase).
 
-Once the coastal spring is restored, the harbor opens a route back to the Kraken. [Read the latest encounter checks](docs/gameplay/README.md#kraken-at-starfish-cove).
+Once the coastal spring is restored, Seeker can face the Kraken again through the harbor Rift. The normal rematch has a tougher guardian and an optional Rusty Sword to recover. [Read the encounter checks](docs/gameplay/README.md#the-kraken-rematch).
 
 [Inspect the playtest records](docs/gameplay/evidence.txt) · [Compare the encounters](docs/gameplay/README.md#reading-a-boss-attack)
 

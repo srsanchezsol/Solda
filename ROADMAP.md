@@ -2,7 +2,7 @@
 
 | Milestone | Evidence | Next check |
 | --- | --- | --- |
-| Kraken at Starfish Cove | [Guest checks in the campaign and Rift](docs/gameplay/README.md#kraken-at-starfish-cove) | Test the entire route on Android with touch controls and a standard inventory. |
+| Kraken at Starfish Cove | [Grenade timing and the Rift rematch](docs/gameplay/README.md#the-kraken-rematch) | Compare first attempts on Android with standard gear. Check the warnings and sword pickup on a narrow screen. |
 | Cardan and the Emerald Tree | [Guest playthrough and Rift checks](docs/gameplay/README.md#cardan-and-the-emerald-tree) | Repeat the route on a phone and check combat timing without assistance. |
 | Android opening | [City 1.0.54](docs/gameplay/README.md#returning-to-blue-bird-plaza) and [V3 captures](README.md) | Repeat a cold start on a physical Seeker |
 | Eastern steps and coastal channel | [Guest crossing, rewards and camera checks](docs/gameplay/README.md#the-eastern-steps-and-the-coastal-channel) | Repeat the channel exit, altar controls and four-piece heart animation on Android hardware. |
