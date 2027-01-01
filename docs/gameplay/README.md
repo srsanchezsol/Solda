@@ -396,6 +396,21 @@ We interrupted the drawing after two strokes and resumed at the third. We also s
 
 Android player scripts compiled. A continuous new adventure, physical Android touch controls and wallet profiles remain untested in this pass.
 
+## A walk through the capital
+
+Follow Mango from the pier to the forge and apothecary. The walk takes you through the market and past Magic Paradise. At the Mirador, take the stairs through the sunflowers to Cock Ranch. Head east from Blue Bird Plaza to see what Mango remembers at the lookout.
+
+To wake a spiral oak, equip the blade you received in the cave. Face the spiral and swing close enough for the blade to touch it. Speaking to the tree gives a hint. Choose your first tree carefully because the game remembers which one you woke first.
+
+### Guest checks in the capital
+
+We used the production scene in the Unity 6000.3.9f1 Editor with Android selected. We used separate Guest saves, positioned Seeker near landmarks, supplied equipment and magic, and sent movement, attacks and dialogue input. These were assisted checks of individual stretches. A continuous playthrough on a physical phone is still pending.
+
+- Walked both ways across the royal footbridge and between the avenue and the Mirador. Entered Magic Paradise using its action prompt and returned through the interior exit.
+- Followed Mango at the market and ranch. Tested both reading the bridge memory to the end and pressing Skip. Returning to the bridge kept the memory available for replay.
+- Checked that talking, using Tideguard, facing away and swinging too far from a stump left it asleep. Seven successful strikes on different trees unlocked the gate. Reloading preserved the first tree, all seven restorations and the evolved blade.
+- Fired Dragon Heads at the six sprouts in Sakura Gardens using the secondary control. Each hit spent ten magic. The path opened after the sixth hit.
+
 ## One Peace and the spiral oaks
 
 Solana Sensei gives Seeker a steel blade after three clean rolls. Try a swing as the falling leaf crosses the ring. Switch back to the gift from the cave to follow the spiral oaks. The first one you restore becomes home, so take a look around before you choose.

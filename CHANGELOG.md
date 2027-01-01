@@ -1,5 +1,11 @@
 # SOLDA changelog
 
+## A walk through the capital · January 1, 2027
+
+- Mango leads the way from Seeker Harbor to the shops and Cock Ranch. His first visit to the lookout now starts as he runs across the bridge.
+- The avenue leads directly to the Mirador. We adjusted the royal crossing, widened the city view and added an entrance prompt at Magic Paradise.
+- A swing with Seeker’s first blade now wakes a spiral oak. The [Guest playtest](docs/gameplay/README.md#a-walk-through-the-capital) checked the seven trees and a save reload in Unity.
+
 ## The Kraken rematch · January 1, 2027
 
 - Reduced campaign Kraken health from 16 to 12. The normal Rift keeps 16 health and moves the optional Rusty Sword to a distinct arm.
