@@ -544,3 +544,17 @@ A shard from the normal Rift rematch raised the balance from 25 to 45. Reloading
 We checked 32,768 seeds per mode for connections in both directions and access to the sanctuary. The generator changes the order of two rooms, so those seeds cover two layouts.
 
 These checks ran in Unity 6000.3.9f1 on macOS with Android selected. We used an isolated Guest save, assisted positioning, water boots for the island check and damage protection during boss checks. The runs exercise progression and rewards. Combat difficulty and an unassisted Android playthrough remain open.
+
+## Kraken at Starfish Cove
+
+The campaign encounter takes place on the deck of the Morning Star. The Abyssal rematch uses a separate stone ring at the Sunken Astrolabe. The guardian's new name and art keep the existing save identifiers.
+
+We reopened the production scene in Unity 6000.3.9f1 and ran Guest mode with isolated checkpoints. We supplied equipment, moved Seeker to specific test positions and accelerated the grenade and sword cycles in the first fight.
+
+| Check | Observed result |
+| --- | --- |
+| Morning Star | The marked arm released one optional sword. A separate victory let Seeker recover the Moonbag, open the chest and purify the spring. The guardian stayed gone on reentry. |
+| Abyssal encounter | Defeating the emerald head started the reveal. The attack control cut both chains and damaged the exposed target over multiple cycles. |
+| Recovery | Four checks covered missed strikes, expired contacts, cancellation and reentry. A pending reward survived a reload. Claiming it again left one receipt. The roll contained no items. |
+
+These checks used the private working game. A full unassisted run and a physical Android playtest remain open. The public Unity snapshot predates this encounter.
