@@ -1,5 +1,11 @@
 # SOLDA changelog
 
+## Kraken at Starfish Cove · January 1, 2027
+
+- The white Kraken now guards the wreck of the Morning Star. Seeker still has to time a grenade and punish the opening with a sword.
+- The Abyssal rematch moves to the Sunken Astrolabe and continues into a second phase. Both encounters use the same saved progression as before.
+- [Guest playtest and reward checks](docs/gameplay/README.md#kraken-at-starfish-cove)
+
 ## Cardan and the Emerald Tree · December 31, 2026
 
 - Brought Seeker’s sword sweep into the forest and kept all three roots in view during Aureon’s fight.
