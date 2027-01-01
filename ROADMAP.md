@@ -2,6 +2,7 @@
 
 | Milestone | Evidence | Next check |
 | --- | --- | --- |
+| Cardan and the Emerald Tree | [Guest playthrough and Rift checks](docs/gameplay/README.md#cardan-and-the-emerald-tree) | Repeat the route on a phone and check combat timing without assistance. |
 | Android opening | [City 1.0.54](docs/gameplay/README.md#returning-to-blue-bird-plaza) and [V3 captures](README.md) | Repeat a cold start on a physical Seeker |
 | Eastern steps and coastal channel | [Guest crossing, rewards and camera checks](docs/gameplay/README.md#the-eastern-steps-and-the-coastal-channel) | Repeat the channel exit, altar controls and four-piece heart animation on Android hardware. |
 | Sakura Gardens and Moonlit Cemetery | [Two-way Guest walk in Unity](docs/gameplay/README.md#sakura-gardens-and-moonlit-cemetery) | Repeat both river crossings on a phone and finish the side quests from a new save. |

@@ -532,3 +532,15 @@ In Octavian’s channel the camera was looking at an older room. It now follows 
 - Checked the channel before and after flooding, exited on foot and stopped moving. Activated each altar from its on-screen action and completed both puzzles.
 
 These checks cover the private Unity project. A physical Android playtest is still pending. This documentation update contains no game build.
+
+## Cardan and the Emerald Tree
+
+Take the Starling from Seeker Harbor to Cardan Landing. After beating Emberfang, pick up the helmet and aim Dragon Heads at the brambles on the north path. In the sanctuary, burn the three roots. Walk back to the southern stairs to recharge. Watch for Aureon to fall, then strike.
+
+In the Guest campaign we opened the optional chests on the island and in Secret Glade. We declined the encounter once, approached again and freed Aureon with three casts and three sword swings. The first chest awarded Stag’s Stride even on an empty shard roll. Purifying the tree unlocked the Rift. A return visit found the guardian gone and the chest still open.
+
+A shard from the normal Rift rematch raised the balance from 25 to 45. Reloading the Guest save preserved the balance, both optional chests and the open gate. The Withered encounter took 27 sword attempts and three Dragon Heads casts using the magic meter in an assisted run. We saw the healing buds, the three shielded charges and the final burst. The reward record went from one pending pickup to zero on contact.
+
+We checked 32,768 seeds per mode for connections in both directions and access to the sanctuary. The generator changes the order of two rooms, so those seeds cover two layouts.
+
+These checks ran in Unity 6000.3.9f1 on macOS with Android selected. We used an isolated Guest save, assisted positioning, water boots for the island check and damage protection during boss checks. The runs exercise progression and rewards. Combat difficulty and an unassisted Android playthrough remain open.

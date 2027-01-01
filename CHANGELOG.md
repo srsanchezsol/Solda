@@ -1,5 +1,11 @@
 # SOLDA changelog
 
+## Cardan and the Emerald Tree · December 31, 2026
+
+- Brought Seeker’s sword sweep into the forest and kept all three roots in view during Aureon’s fight.
+- Restored the island and glade chests. The guardian chest keeps its original roll, and returning to a purified sanctuary leaves the clearing peaceful.
+- [Guest campaign and Rift checks](docs/gameplay/README.md#cardan-and-the-emerald-tree)
+
 ## The eastern steps and the coastal channel · December 30, 2026
 
 - Connected the garden clearing to the eastern path. Seeker can walk the steps both ways with an equipped companion.
