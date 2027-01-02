@@ -723,3 +723,11 @@ We saved and reopened the production scene in Unity 6000.3.9f1 with Android sele
 | Chest and forge | The chest granted Popblade once. With test materials supplied, all four upgrades persisted, and a repeat request at each previous level spent nothing. |
 
 The complete walk from the first clue, linked profiles and physical Android controls still need a playtest.
+
+## Mango at the carnival
+
+Mango explains a piece of crypto slang when Seeker first encounters it. A later conversation depends on how a chase ends.
+
+In Unity 6000.3.9f1 we saved and reopened the production scene and selected Play as Guest. On an isolated profile, we staged the quest prerequisites, advanced the first conversation and used Skip to leave the following cutscene. The chase checks supplied the starting conditions and triggered both outcomes directly. Eight dialogue lines each had one active reading panel and a portrait. The extra exchange appeared only on capture. Neither outcome allowed a second settlement.
+
+The checks covered dialogue and saved outcomes. We still need a continuous run through both encounters and a phone playtest.
