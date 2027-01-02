@@ -7,6 +7,7 @@
 | Market conversations | [Four shop greetings and the new prompt](docs/gameplay/README.md#faces-of-market-avenue) | Check touch targets, type size and safe areas on Android hardware. |
 | Capital walk | [Mango, the Mirador and the seven oaks](docs/gameplay/README.md#a-walk-through-the-capital) | Play the whole walk on an Android phone and check the bridge framing on a narrow display. |
 | Kraken at Starfish Cove | [Deck combat](docs/gameplay/README.md#the-morning-star-deck) and [Grenade timing and the Rift rematch](docs/gameplay/README.md#the-kraken-rematch) | Compare first attempts on Android with standard gear. Check the warnings and sword pickup on a narrow screen. |
+| Emerald Depths | [Guest route, save and expedition checks](docs/gameplay/README.md#below-the-emerald-forest) | Walk both routes on Android and tune encounter timing with unassisted play. |
 | Cardan and the Emerald Tree | [Guest playthrough and Rift checks](docs/gameplay/README.md#cardan-and-the-emerald-tree) | Repeat the route on a phone and check combat timing without assistance. |
 | Android opening | [City 1.0.54](docs/gameplay/README.md#returning-to-blue-bird-plaza) and [V3 captures](README.md) | Repeat a cold start on a physical Seeker |
 | Eastern steps and coastal channel | [Guest crossing, rewards and camera checks](docs/gameplay/README.md#the-eastern-steps-and-the-coastal-channel) | Repeat the channel exit, altar controls and four-piece heart animation on Android hardware. |

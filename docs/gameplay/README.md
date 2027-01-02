@@ -620,6 +620,21 @@ In Octavian’s channel the camera was looking at an older room. It now follows 
 
 These checks cover the private Unity project. A physical Android playtest is still pending. This documentation update contains no game build.
 
+## Below the Emerald Forest
+
+At Seeker Harbor, take the Starling and choose Cardano V2. The stairs in the Ancient Ruins lead underground. Watch the floor as you explore. The markings change when you solve a puzzle, and water from two side chambers opens the way forward.
+
+We checked the working scene in Unity 6000.3.9f1 with Android selected. The automated sessions used Play as Guest, a separate save, staged positions, seeded expeditions, assisted combat inputs and extended damage protection for part of the route.
+
+| Check | What happened |
+| --- | --- |
+| Passage gates | The north exit stayed closed before the channels opened. The next locked exit opened after the key was collected. |
+| Persistence | Restarting in the forge kept both channels open, the key, the vault pickup and the two miniboss rewards. |
+| Expeditions | Standard and Hard both returned to the campaign. A repeated purchase was rejected. Leaving a third expedition preserved both clears. |
+| Collection | We spent three available Cores on a furnishing. Its position and rotation survived a restart. Reloading before the Hard chest preserved its pending drop. |
+
+These checks cover the private working project. Continuous movement, difficulty and touch controls still need a full run on an Android phone.
+
 ## Cardan and the Emerald Tree
 
 Take the Starling from Seeker Harbor to Cardan Landing. After beating Emberfang, pick up the helmet and aim Dragon Heads at the brambles on the north path. In the sanctuary, burn the three roots. Walk back to the southern stairs to recharge. Watch for Aureon to fall, then strike.
