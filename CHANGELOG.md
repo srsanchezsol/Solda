@@ -1,5 +1,11 @@
 # SOLDA changelog
 
+## The Jade Bell and Brom’s Forge · January 1, 2027
+
+- Mora stocks the general store on Market Avenue. She buys spare crafting materials and offers a glass of milk after a rough return to town.
+- Brom shows the equipment you own and one step ahead. Mark a recipe and Mora will flag its ingredients before you sell them.
+- [See the Guest shop and crafting checks](docs/gameplay/README.md#the-jade-bell-and-broms-forge).
+
 ## Reading on the move · January 1, 2027
 
 - The notice board, archive, journal and travel menus now share the dialogue frame and type. The older Back controls use the same treatment.

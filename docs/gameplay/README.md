@@ -396,6 +396,28 @@ We interrupted the drawing after two strokes and resumed at the third. We also s
 
 Android player scripts compiled. A continuous new adventure, physical Android touch controls and wallet profiles remain untested in this pass.
 
+## The Jade Bell and Brom’s Forge
+
+Mora remembers the sound of Seeker’s footsteps. Stop at the general store on Market Avenue for bread, ammunition and magic. The stock follows the abilities Seeker has unlocked. The Witch still handles bottled potions.
+
+After a city revival, arrive with at most one heart and fewer than five shards. Mora offers one glass of milk for that defeat. Seeker drinks it there and recovers one heart. Selling spare materials takes a separate confirmation. Mark a recipe at Brom’s Forge and the shop highlights how many of each ingredient Brom needs.
+
+### Checks in the production scene
+
+We saved and reopened the scene in Unity 6000.3.9f1 with Android selected. We used isolated Guest saves, staged inventory and health conditions, and exercised the in-game controls.
+
+| Check | Observed result |
+| --- | --- |
+| Drink the milk and reload | Seeker kept two hearts and three shards. Returning to one heart without another defeat did not unlock a second glass. |
+| Return after another defeat | Two separate revivals with four shards each unlocked a new glass. A third revival with 90 shards did not. |
+| Sell two boss drops | The balance went from 3 to 11. Replaying the confirmation did not pay out twice. A sale over the 999-shard limit was refused. |
+| Restock | Seeker refilled magic, bought one arrow and one grenade, then ate bread. The balance went from 80 to 51. |
+| Restore a sword | The missing material blocked restoration. With the recipe complete, the balance went from 74 to 24. Only the next form became visible. |
+| Craft boots | Brom used the required materials once and offered to equip the new pair. |
+| Forge Popblade | The initial mold took four latex and two thread. The next upgrade took three latex and one thread. |
+
+These checks cover the editor. Physical Android input and a full campaign playthrough remain unverified.
+
 ## Reading on the move
 
 On a small screen, the art needs room around the dialogue. We carried the same compact frame, ivory lettering and fine gold trim into the notice board, archive, item pages and travel screens. The title menu also uses the new type. Skip sits at the top right inside the safe area.
