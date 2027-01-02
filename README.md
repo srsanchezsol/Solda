@@ -29,6 +29,8 @@ Seeker wakes in a shipwreck grotto. On the beach, a stranded companion needs hel
 
 [Learn Dodge Roll and walk with Sr Sanchez →](docs/gameplay/README.md#two-visits-to-panda-garden)
 
+[See how the new reading controls work →](docs/gameplay/README.md#reading-on-the-move)
+
 [Meet the shopkeepers of Market Avenue →](docs/gameplay/README.md#faces-of-market-avenue)
 
 [Fight the Kraken on the Morning Star →](docs/gameplay/README.md#the-morning-star-deck)
