@@ -2,6 +2,7 @@
 
 | Milestone | Evidence | Next check |
 | --- | --- | --- |
+| Guardian checkpoint | [Isolated campaign and Rift victories](docs/gameplay/README.md#a-guardian-checkpoint) | Connect the sailing route and walk the complete approach on a phone |
 | Market supplies and crafting | [Mora’s shop and Brom’s equipment paths](docs/gameplay/README.md#the-jade-bell-and-broms-forge) | Test small screens and measure how often players need to sell crafting materials after defeat. |
 | Reading and navigation | [Story controls and seven menu destinations](docs/gameplay/README.md#reading-on-the-move) | Check uninterrupted playback and touch targets on an Android phone. |
 | Market conversations | [Four shop greetings and the new prompt](docs/gameplay/README.md#faces-of-market-avenue) | Check touch targets, type size and safe areas on Android hardware. |

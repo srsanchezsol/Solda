@@ -690,3 +690,19 @@ We reopened the production scene in Unity 6000.3.9f1 with Android selected and s
 | Abyssal Rift | The fight reached its second phase. All four chain checks passed. |
 
 We supplied equipment and extra health, moved Seeker to test positions and selected the mouth directions. The grenades flew in real time. We accelerated the campaign victory cycles and skipped the transition cinematic in the Abyssal check. We did not finish the second phase. An unassisted playthrough and physical Android testing remain open. The public Unity snapshot predates these changes.
+
+## A guardian checkpoint
+
+The next encounter pairs two courtyard waves with a guardian. Each wave ends when both guards fall and a timed seal breaks. The arch opens on foot. A spring restores health and sets a checkpoint.
+
+We reopened the production scene in Unity 6000.3.9f1 with Android selected. The test started through the opening and Play as Guest. We supplied equipment on isolated saves and entered the encounter directly. The journey by ship is still pending.
+
+| Check | What happened |
+| --- | --- |
+| Courtyard | Editor checks covered all 36 orders of the two guards and one seal in each wave. Simulated touch controls cleared both waves in Play Mode. |
+| First meeting | A tap outside Skip left the scene running. We watched the full sequence and tested Skip on another save. Reopening a save made during the entrance restarted the sequence safely. |
+| Retry | After a defeat Seeker returned to the chamber with one heart. The guards and introduction stayed cleared. |
+| Victory | With a ten-heart test profile, we completed the fight and walked out to the spring. Reloading the victory kept the guardian defeated and the campaign count at one. |
+| Rift | A separate run went straight to combat. The win recorded once, and reusing the same expedition ID was rejected. |
+
+These checks cover Play Mode and the Android script assemblies. The sailing route and physical phone controls still need a playtest.
