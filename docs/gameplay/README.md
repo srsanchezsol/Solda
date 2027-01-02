@@ -396,6 +396,22 @@ We interrupted the drawing after two strokes and resumed at the third. We also s
 
 Android player scripts compiled. A continuous new adventure, physical Android touch controls and wallet profiles remain untested in this pass.
 
+## Reading on the move
+
+On a small screen, the art needs room around the dialogue. We carried the same compact frame, ivory lettering and fine gold trim into the notice board, archive, item pages and travel screens. The title menu also uses the new type. Skip sits at the top right inside the safe area.
+
+We reopened the production scene in Unity 6000.3.9f1 with Android selected. An automated Guest session used isolated saves, opened selected screens directly and sent pointer events to their controls.
+
+| Interaction | Editor result |
+| --- | --- |
+| Open the notice board and turn the page | The second page displayed its own text and navigation. |
+| Move between seven menu destinations | Each destination had one selected tab. |
+| Use Back in the archive, districts and supplies | The three controls responded and returned to their parent views. |
+| Hide a memory caption and touch the art | The memory stayed open. Skip remained available. |
+| Press Submit or touch the middle of the prologue | The title stayed closed. Pressing Skip opened the title. Cancel dismissed the save confirmation. |
+
+The Mac editor intermittently held the opening movie at its first frame. The button checks covered a moving passage and a stalled start. A complete uninterrupted screening and a physical Android pass are still open. These results describe the private working game.
+
 ## Faces of Market Avenue
 
 The Witch leans across the lower edge of the screen as she tells Seeker about a sailor’s potion order. Brom still has his hammer over his shoulder. Each portrait now appears at the first greeting, while the street stays visible behind the conversation.

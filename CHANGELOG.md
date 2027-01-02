@@ -1,5 +1,11 @@
 # SOLDA changelog
 
+## Reading on the move · January 1, 2027
+
+- The notice board, archive, journal and travel menus now share the dialogue frame and type. The older Back controls use the same treatment.
+- The prologue and illustrated sequences have a dedicated Skip button. Tapping an illustration keeps the story open, even with its caption hidden.
+- [See the Guest input checks and playback limits](docs/gameplay/README.md#reading-on-the-move).
+
 ## Faces of Market Avenue · January 1, 2027
 
 - The Witch, Brom, Stella and Celeste greet Seeker with half-length portraits. The sisters keep the same outfit when the player opens the catalog.
