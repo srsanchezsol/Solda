@@ -1,5 +1,10 @@
 # SOLDA changelog
 
+## Mora at the counter · January 1, 2027
+
+- Mora has a new market sprite and a second expression for her gift of milk. The shop keeps the bottle and her hands clear of the message panel.
+- [Read the portrait and transaction checks](docs/gameplay/README.md#mora-at-the-counter).
+
 ## Below the Emerald Forest · January 1, 2027
 
 - The second Cardan route now descends into eleven interconnected chambers. The original forest is still a separate choice at the harbor.

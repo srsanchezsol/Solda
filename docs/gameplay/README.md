@@ -418,6 +418,18 @@ We saved and reopened the scene in Unity 6000.3.9f1 with Android selected. We us
 
 These checks cover the editor. Physical Android input and a full campaign playthrough remain unverified.
 
+### Mora at the counter
+
+On Market Avenue, look for the red ponytail and the little bell. Mora holds a bottle in both hands when she offers milk. After Seeker drinks, her usual smile returns and the free serving leaves the list.
+
+We reopened the working scene in Unity 6000.3.9f1 and entered through Play as Guest. The checks used a separate city save, staged positions, health and supplies, and automated button presses.
+
+- The gift restored one heart. The balance stayed at four shards. Reloading and returning with one heart preserved the receipt.
+- Cancelling a sale left the inventory intact. Confirming two Kraken’s Tentacles paid eight shards once, even when the confirmation was repeated.
+- Restocking magic, an arrow, a grenade and bread took the balance from 80 to 51 shards. Closing the shop restored control of Seeker.
+
+We checked the market sprite beside Seeker and both expressions at 2160 × 1080 in the editor. Physical phone input and display quality still need a device test.
+
 ## Reading on the move
 
 On a small screen, the art needs room around the dialogue. We carried the same compact frame, ivory lettering and fine gold trim into the notice board, archive, item pages and travel screens. The title menu also uses the new type. Skip sits at the top right inside the safe area.
