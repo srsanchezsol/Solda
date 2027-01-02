@@ -1,5 +1,10 @@
 # SOLDA changelog
 
+## A guardian checkpoint · January 1, 2027
+
+- Two waves lead into a guardian fight. A defeat after the introduction now returns Seeker directly to the fight. A separate Rift run leaves the campaign victory intact.
+- [Read the isolated Guest checks](docs/gameplay/README.md#a-guardian-checkpoint). The sailing route is still in development.
+
 ## Mora at the counter · January 1, 2027
 
 - Mora has a new market sprite and a second expression for her gift of milk. The shop keeps the bottle and her hands clear of the message panel.
