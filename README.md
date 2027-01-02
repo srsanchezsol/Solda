@@ -53,6 +53,8 @@ Seeker wakes in a shipwreck grotto. On the beach, a stranded companion needs hel
 
 [Follow the eastern steps and revisit the coastal channel →](docs/gameplay/README.md#the-eastern-steps-and-the-coastal-channel)
 
+[Descend into the Emerald Depths →](docs/gameplay/README.md#below-the-emerald-forest)
+
 [Cross the forest and free Aureon →](docs/gameplay/README.md#cardan-and-the-emerald-tree)
 
 [See how older saves return to Blue Bird Plaza →](docs/gameplay/README.md#returning-to-blue-bird-plaza)

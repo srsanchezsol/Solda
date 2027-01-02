@@ -1,5 +1,11 @@
 # SOLDA changelog
 
+## Below the Emerald Forest · January 1, 2027
+
+- The second Cardan route now descends into eleven interconnected chambers. The original forest is still a separate choice at the harbor.
+- Tested both expedition difficulties in Unity Play Mode. Reloading before a treasure pickup preserved its contents.
+- [Read the Guest session notes and test limits](docs/gameplay/README.md#below-the-emerald-forest).
+
 ## The Jade Bell and Brom’s Forge · January 1, 2027
 
 - Mora stocks the general store on Market Avenue. She buys spare crafting materials and offers a glass of milk after a rough return to town.
