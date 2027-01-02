@@ -2,6 +2,7 @@
 
 | Milestone | Evidence | Next check |
 | --- | --- | --- |
+| Market conversations | [Four shop greetings and the new prompt](docs/gameplay/README.md#faces-of-market-avenue) | Check touch targets, type size and safe areas on Android hardware. |
 | Capital walk | [Mango, the Mirador and the seven oaks](docs/gameplay/README.md#a-walk-through-the-capital) | Play the whole walk on an Android phone and check the bridge framing on a narrow display. |
 | Kraken at Starfish Cove | [Deck combat](docs/gameplay/README.md#the-morning-star-deck) and [Grenade timing and the Rift rematch](docs/gameplay/README.md#the-kraken-rematch) | Compare first attempts on Android with standard gear. Check the warnings and sword pickup on a narrow screen. |
 | Cardan and the Emerald Tree | [Guest playthrough and Rift checks](docs/gameplay/README.md#cardan-and-the-emerald-tree) | Repeat the route on a phone and check combat timing without assistance. |

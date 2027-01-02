@@ -396,6 +396,21 @@ We interrupted the drawing after two strokes and resumed at the third. We also s
 
 Android player scripts compiled. A continuous new adventure, physical Android touch controls and wallet profiles remain untested in this pass.
 
+## Faces of Market Avenue
+
+The Witch leans across the lower edge of the screen as she tells Seeker about a sailor’s potion order. Brom still has his hammer over his shoulder. Each portrait now appears at the first greeting, while the street stays visible behind the conversation.
+
+The production scene ran in Unity 6000.3.9f1 Play Mode through Opening V3 and Guest. An automated run placed Seeker at each contact using an isolated city save, then pressed the contextual button and advanced the conversation.
+
+| Check | Result |
+| --- | --- |
+| Four Market Avenue counters | The Witch, Brom, Stella and Celeste each opened one reading panel with the matching portrait. The sisters kept their outfit through the next prompt. |
+| Confirmation | An outside tap left the decision open. Cancel recorded zero callbacks. A double activation of Buy recorded one callback in a controlled check. |
+| Layout | A long heading and text spanning two pages were exercised with up to eight choices at three simulated safe widths. The short Aureon decision used about a quarter of the screen height. |
+| Other views | The editor run also inspected the potion counter, the tailor catalog, inventory, key items, a two-page notice and a pickup receipt. |
+
+These checks cover the private game in the editor. Touch comfort on a phone and an end-to-end purchase in each shop remain open. This documentation update includes no APK.
+
 ## The Morning Star deck
 
 The deck is wide enough to dodge. The opening is small enough to reach the Kraken. Follow its head as it turns, throw a grenade into the open mouth, then step to the rim and swing. The Kraken leans toward the side where the grenade came from.
