@@ -1,5 +1,11 @@
 # SOLDA changelog
 
+## Faces of Market Avenue · January 1, 2027
+
+- The Witch, Brom, Stella and Celeste greet Seeker with half-length portraits. The sisters keep the same outfit when the player opens the catalog.
+- A compact frame gives short decisions less screen space. The action prompt follows Seeker and grows to fit shop names. Quest notices and pickup receipts share the new palette.
+- [Read the Guest playtest notes](docs/gameplay/README.md#faces-of-market-avenue) for the interaction checks and remaining phone tests.
+
 ## The Morning Star deck · January 1, 2027
 
 - The hull keeps its original size. A smaller opening gives Seeker more planks to cross and brings the stunned Kraken within sword reach.
