@@ -348,6 +348,8 @@ We started the production scene in Unity 6.3 LTS with Android selected and resum
 
 ### A spare Tide Core
 
+The trade described here was part of an earlier build. See [A new carnival ticket](#a-new-carnival-ticket) for the current price.
+
 The three coastal cores pay for the backpack and two altars. A starfish rematch could previously succeed on its reward roll and leave nothing to collect. The game now saves a successful drop with the daily victory and credits it on pickup.
 
 For the rematch check we moved the previous nest dates back one day in an isolated Guest copy. We fought at Crown Pool, reopened the save before pickup and found one core on the ground and zero in the bag. Collecting it raised the balance to one. In separate interaction checks we positioned Seeker near the city residents. Cancelling the offer kept the core. Accepting it consumed one and the cart issued three invitations.
@@ -706,3 +708,18 @@ We reopened the production scene in Unity 6000.3.9f1 with Android selected. The 
 | Rift | A separate run went straight to combat. The win recorded once, and reusing the same expedition ID was rejected. |
 
 These checks cover Play Mode and the Android script assemblies. The sailing route and physical phone controls still need a playtest.
+
+## A new carnival ticket
+
+The Balloonsville ticket costs 100 Shards. Existing ticket holders keep their place. Seeker keeps the equipped sword and crafting materials throughout the encounter.
+
+We saved and reopened the production scene in Unity 6000.3.9f1 with Android selected. We started through Play as Guest on an isolated save, positioned Seeker at the relevant stops and supplied the story prerequisites. The checks used simulated taps for the offer and direct combat inputs to the encounter controller.
+
+| Check | Result |
+| --- | --- |
+| Ticket | Cancelling left 337 Shards. Accepting left 237. Separate checks rejected 99, accepted exactly 100 without a Core and honored an existing ticket. |
+| Inventory | The first pickup caption fit on one line. For stacks from zero to ten, the player kept the extra unit on odd counts. Materials, potions and equipment stayed intact. |
+| Recovery | We reloaded between the story event and the fight. All five Normal phases completed. The held balance returned once. A separate full-bag check preserved the excess for later collection. |
+| Chest and forge | The chest granted Popblade once. With test materials supplied, all four upgrades persisted, and a repeat request at each previous level spent nothing. |
+
+The complete walk from the first clue, linked profiles and physical Android controls still need a playtest.
