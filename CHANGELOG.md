@@ -1,5 +1,10 @@
 # SOLDA changelog
 
+## A new carnival ticket · January 2, 2027
+
+- Balloonsville now charges 100 Shards for entry. Seeker keeps crafting materials and the Cores needed for coastal progression.
+- [Guest checks in Unity](docs/gameplay/README.md#a-new-carnival-ticket) covered the purchase, stack sizes, a reload and recovery after the Normal fight.
+
 ## A guardian checkpoint · January 1, 2027
 
 - Two waves lead into a guardian fight. A defeat after the introduction now returns Seeker directly to the fight. A separate Rift run leaves the campaign victory intact.
