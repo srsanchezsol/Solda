@@ -1,5 +1,9 @@
 # SOLDA changelog
 
+## Mango at the carnival · January 2, 2027
+
+- Mango explains the first encounter and reacts differently to two chase outcomes. [Guest checks](docs/gameplay/README.md#mango-at-the-carnival) covered portraits, dialogue panels and control returning to the player.
+
 ## A new carnival ticket · January 2, 2027
 
 - Balloonsville now charges 100 Shards for entry. Seeker keeps crafting materials and the Cores needed for coastal progression.
